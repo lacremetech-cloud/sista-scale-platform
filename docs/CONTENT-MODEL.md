@@ -1,0 +1,113 @@
+# MODÈLE DE CONTENU — Cours et missions
+
+> Document fondateur. Voir aussi : [PEDAGOGY.md](PEDAGOGY.md) ·
+> [PRODUCT-SPEC.md](PRODUCT-SPEC.md) · [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)
+
+Ce document définit le **modèle éditorial** d'un cours et d'une mission. Il sert de
+référence commune aux auteurs de contenu et à la future modélisation de données (voir
+[ARCHITECTURE.md](ARCHITECTURE.md)). Il ne préjuge pas du schéma technique.
+
+## Principes
+
+- Un contenu du parcours principal ne garde que ce qui sert à **agir** et obtenir un
+  **premier résultat** ; l'avancé va dans Tutoriels / Aller plus loin / Ressources.
+- Chaque champ ci-dessous est **optionnel ou obligatoire** selon indiqué, pour éviter
+  le remplissage générique.
+
+## Modèle d'une **mission**
+
+Une mission est l'unité d'action. Champs :
+
+| Champ | Obligatoire | Description |
+|-------|:-----------:|-------------|
+| `titre` | ✅ | Intitulé court et orienté action. |
+| `objectif` | ✅ | Objectif concret de la mission. |
+| `resultat_attendu` | ✅ | Ce que la participante obtient à la fin. |
+| `duree_indicative` | ✅ | Estimation de temps (indicative, non contractuelle). |
+| `prerequis` | ⬜ | Missions ou acquis nécessaires. |
+| `texte` | ✅ | Cours écrit en **HTML** (assaini au rendu). |
+| `video` | ⬜ | Vidéo courte intégrée (Bunny Stream envisagé). |
+| `schema` | ⬜ | Schéma, illustration ou mind map si utile. |
+| `exemples` | ✅ | **Au moins trois** exemples concrets. |
+| `action` | ✅ | Action immédiate à réaliser. |
+| `livrable` | ✅ | Livrable produit par l'action. |
+| `criteres` | ✅ | Critères de validation du livrable. |
+| `quiz` | ⬜ | Quiz de vérification (correction automatique). |
+| `soutien_mindset` | ⬜ | Bloc mindset contextuel (voir ci-dessous). |
+| `citation` | ⬜ | Citation typée (voir ci-dessous), si elle apporte vraiment. |
+| `ressources` | ⬜ | Modèles, trames, checklists associés. |
+| `tutoriels_associes` | ⬜ | Liens vers les tutoriels utiles. |
+| `approfondissements` | ⬜ | Liens « Aller plus loin ». |
+| `mode_correction` | ✅ | `automatique` / `assistée` / `humaine` (un ou plusieurs). |
+| `deblocage` | ✅ | Ce que la validation débloque. |
+| `version` | ✅ | Version éditoriale du contenu. |
+| `statut_editorial` | ✅ | `brouillon` / `en_revue` / `publie` / `archive`. |
+
+## Modèle d'un **cours**
+
+Un cours regroupe et ordonne des missions au sein d'un niveau. Champs :
+
+| Champ | Obligatoire | Description |
+|-------|:-----------:|-------------|
+| `titre` | ✅ | Titre du cours. |
+| `objectif` | ✅ | Résultat visé du cours (aligné sur le niveau). |
+| `duree_indicative` | ✅ | Estimation globale indicative. |
+| `prerequis` | ⬜ | Cours/niveaux préalables. |
+| `niveau` | ✅ | Niveau 0 à 8 (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)). |
+| `missions` | ✅ | Missions ordonnées. |
+| `livrable_de_niveau` | ✅ | Livrable clé du niveau. |
+| `ressources` | ⬜ | Ressources transverses du cours. |
+| `version` | ✅ | Version éditoriale. |
+| `statut_editorial` | ✅ | `brouillon` / `en_revue` / `publie` / `archive`. |
+
+## Bloc **soutien mindset** (structure)
+
+Quand présent, il suit trois temps :
+
+1. **Ce que tu risques de ressentir** ;
+2. **Ce que cela signifie réellement** ;
+3. **Ce que tu dois faire maintenant**.
+
+Il est **contextuel** : placé au moment du blocage émotionnel attendu (voir
+[PEDAGOGY.md](PEDAGOGY.md)).
+
+## Objet **citation** (structure)
+
+| Champ | Obligatoire | Description |
+|-------|:-----------:|-------------|
+| `texte` | ✅ | Le texte de la citation. |
+| `type` | ✅ | `authentifiee` / `traduction` / `reformulation` / `maxime_populaire` / `originale_sista_scale`. |
+| `auteur` | ⬜ | Requis si `type = authentifiee` ou `traduction`. |
+| `source` | ⬜ | Référence vérifiable si disponible. |
+
+**Règle stricte** : aucune citation inventée ou faussement attribuée. En cas de doute
+sur l'auteur, utiliser `maxime_populaire` ou `reformulation`, ou ne pas l'inclure.
+
+## Objet **quiz** (structure)
+
+| Champ | Obligatoire | Description |
+|-------|:-----------:|-------------|
+| `questions` | ✅ | Liste de questions. |
+| `type_question` | ✅ | Déterministe (choix unique/multiple, vrai-faux). |
+| `feedback` | ✅ | Feedback immédiat par question. |
+| `reessai` | ✅ | Réessai autorisé, non punitif. |
+
+## Statuts éditoriaux
+
+- `brouillon` → en cours de rédaction, non visible des participantes ;
+- `en_revue` → en relecture/validation ;
+- `publie` → visible dans le parcours ;
+- `archive` → retiré du parcours, conservé pour historique.
+
+## Versionnage
+
+- Chaque cours et mission porte une **version** éditoriale.
+- Les mises à jour de contenu font partie de l'offre (accès un an aux mises à jour) ;
+  le versionnage permet de tracer les évolutions sans casser la progression.
+
+## Séparation des espaces
+
+- **Parcours principal** : missions du chemin critique (niveaux 0 à 8).
+- **Tutoriels** : « comment faire » techniques, reliés via `tutoriels_associes`.
+- **Aller plus loin / Ressources** : approfondissements et modèles, reliés via
+  `approfondissements` et `ressources`.
