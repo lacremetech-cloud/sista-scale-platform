@@ -44,7 +44,8 @@ pendant la phase de fondation.
 12. recevoir un premier retour ;
 13. visualiser sa progression ;
 14. valider la mission ;
-15. débloquer la suivante.
+15. débloquer la ou les missions dont les compétences prérequises sont désormais
+    validées.
 
 Cette liste est la **tranche verticale de référence** du produit.
 
@@ -243,19 +244,27 @@ confondus avec les **preuves de compétence** : les afficher séparément.
 
 ## 17. Critères d'acceptation de la première tranche verticale
 
-La première tranche verticale (une fois le développement autorisé) est acceptée si une
-participante peut, sur au moins **une mission réelle des Étapes 0 à 2**, enchaîner
-**toutes** les phases du parcours de la §2 :
+La première tranche verticale (une fois le développement autorisé, **tranche T3** de la
+[ROADMAP.md](ROADMAP.md)) est acceptée si une participante peut, sur au moins **une
+mission complète des Étapes 0 à 2**, enchaîner les phases essentielles du parcours de
+la §2 :
 
 - créer un compte et se connecter (authentification fonctionnelle) ;
 - découvrir le manifeste ;
 - compléter le diagnostic ;
 - accéder au tableau de bord ;
-- ouvrir une mission, lire le cours HTML, regarder la vidéo intégrée ;
+- ouvrir une mission et lire le cours (rendu) ;
 - répondre à un quiz avec feedback ;
-- réaliser une action et déposer un livrable ;
-- recevoir un premier retour (au minimum assisté) ;
-- visualiser sa progression, valider la mission et débloquer la suivante.
+- réaliser une action et déposer un livrable (texte/lien) ;
+- recevoir un **feedback minimal** (automatique simple, simulé ou humain selon le
+  besoin) ;
+- visualiser sa progression, valider la mission et débloquer la ou les missions dont
+  les compétences prérequises sont désormais validées.
+
+**Hors périmètre de T3** (fonctionnalités du produit livrées plus tard, **non** exigées
+pour valider cette tranche) : la **vidéo intégrée** arrive en **T6**, la **correction
+assistée par IA** en **T7** (voir [ROADMAP.md](ROADMAP.md)). Les vidéos restent une
+fonctionnalité du produit, mais ne conditionnent pas la validation de T3.
 
 **Non-fonctionnels attendus** : accessibilité de base, responsive mobile d'abord,
 sécurité des accès, aucun secret exposé, contenus versionnés.

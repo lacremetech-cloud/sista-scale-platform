@@ -75,12 +75,19 @@ Le détail du dossier client d'un cas-école est décrit dans
 
 ## 3. Progression
 
-- Le parcours est **progressif** : chaque **étape** prépare la suivante (les Étapes 0
-  à 8, voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
-- Une mission ne se débloque qu'après validation de ce qui la précède, sauf pour les
-  contenus optionnels (tutoriels, approfondissements).
-- La progression est **visible** : la participante voit toujours où elle en est et ce
-  qui vient ensuite.
+- Le parcours reste **progressif** : les Étapes 0 à 8 structurent la montée en
+  compétence (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)), **sans** constituer
+  un tunnel séquentiel.
+- Une mission se débloque lorsque ses **compétences prérequises sont validées** :
+  l'**ordre numérique des Étapes ne détermine pas seul le déblocage**.
+- Après l'**Étape 2**, les rails **commercial** et **delivery** restent **réellement
+  parallèles** ; on peut avancer dans l'un pendant que l'autre attend.
+- Une même validation peut **débloquer une ou plusieurs missions** pertinentes selon le
+  **graphe de compétences** (voir [PRODUCT-SPEC.md](PRODUCT-SPEC.md) §9).
+- Les contenus optionnels (tutoriels, approfondissements) restent accessibles librement,
+  hors chemin critique.
+- La progression est **visible** : la participante voit toujours où elle en est et
+  quelles missions sont ouvertes.
 
 ## 4. Charge cognitive maîtrisée
 
@@ -174,7 +181,8 @@ La multimodalité sert la compréhension ; elle n'est pas décorative.
 ## 9. Gamification sobre
 
 - La gamification soutient la motivation sans infantiliser : progression visible,
-  déblocage de la mission suivante, jalons d'étape, célébration des livrables.
+  déblocage des missions dont les compétences prérequises sont validées, jalons
+  d'étape, célébration des livrables.
 - Elle reste **sobre** : pas de surenchère de badges, pas de mécanique addictive, pas
   de compétition anxiogène entre participantes.
 - La vraie récompense reste le **résultat réel** (prospects qualifiés, rendez-vous,
