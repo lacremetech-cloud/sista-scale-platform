@@ -22,6 +22,7 @@ closing).
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — architecture proposée (non implémentée)
 - [docs/ROADMAP.md](docs/ROADMAP.md) — tranches verticales
 - [docs/CONTENT-MODEL.md](docs/CONTENT-MODEL.md) — modèle éditorial cours / mission
+- [docs/METRICS.md](docs/METRICS.md) — indicateurs pédagogie / produit / opérations
 - [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md) — décisions non tranchées
 - [docs/adr/](docs/adr/README.md) — décisions d'architecture
 

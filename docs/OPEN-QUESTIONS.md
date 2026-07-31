@@ -55,8 +55,8 @@
 - **Raison** : impacte le stockage, la sécurité et l'expérience de dépôt.
 - **Options** : (a) texte + lien uniquement au début ; (b) texte + lien + fichiers ;
   (c) intégrations tierces (Google Drive, etc.).
-- **Recommandation provisoire** : (a) pour la première tranche livrable, puis (b).
-- **Moment limite** : avant la tranche T7 (Livrables), voir [ROADMAP.md](ROADMAP.md).
+- **Recommandation provisoire** : (a) pour la première boucle, puis (b).
+- **Moment limite** : avant la tranche T3 (première boucle), voir [ROADMAP.md](ROADMAP.md).
 
 ## Q3 — Contrôle d'accès aux vidéos (Bunny Stream)
 
@@ -66,7 +66,7 @@
 - **Options** : (a) URLs signées par participante ; (b) accès restreint par
   domaine/référent ; (c) non listé sans protection forte.
 - **Recommandation provisoire** : (a) — URLs signées, cohérent avec une offre premium.
-- **Moment limite** : avant la tranche T9 (Bunny).
+- **Moment limite** : avant la tranche T6 (Vidéos).
 
 ## Q4 — Fournisseur et modèle d'API d'IA
 
@@ -76,17 +76,95 @@
 - **Options** : (a) un fournisseur unique ; (b) abstraction multi-fournisseurs.
 - **Recommandation provisoire** : (b) — prévoir une abstraction pour ne pas se
   verrouiller, décider le fournisseur par ADR au moment de la tranche IA.
-- **Moment limite** : avant la tranche T11 (IA).
+- **Moment limite** : avant la tranche T7 (IA).
 
 ## Q5 — Source de stockage du contenu éditorial (CMS)
 
-- **Question** : les cours HTML et missions sont-ils stockés en base, en fichiers
-  versionnés, ou via un CMS ?
-- **Raison** : impacte l'édition, le versionnage et la charge opérationnelle. (Les
-  **sources** éditoriales autorisées sont, elles, fixées dans
-  [CONTENT-MODEL.md](CONTENT-MODEL.md).)
-- **Options** : (a) base de données + admin maison ; (b) fichiers versionnés ; (c)
-  CMS tiers.
-- **Recommandation provisoire** : (a) — base + interface admin, cohérent avec le
-  versionnage et la faible charge opérationnelle ; à trancher par ADR.
-- **Moment limite** : avant la tranche T5 (Missions et progression).
+- **Question** : les cours et missions sont-ils rédigés/stockés en **fichiers
+  versionnés** (Markdown/MDX ou données structurées), en base, ou via un **CMS** ?
+- **Raison** : impacte l'édition, le versionnage et la charge opérationnelle. (Le
+  **format d'auteur vs affiché** et les **sources** éditoriales autorisées sont fixés
+  dans [CONTENT-MODEL.md](CONTENT-MODEL.md) ; l'**état de la participante** est en
+  Supabase.)
+- **Options** : (a) **contenu versionné dans le dépôt** (probablement MDX ou format
+  structuré) ; (b) base + interface admin ; (c) CMS tiers.
+- **Recommandation provisoire — V1** : (a) — **contenu versionné dans le repository**,
+  probablement **MDX ou format structuré**, pour **lancer vite** et travailler
+  efficacement avec Claude Code.
+- **Évolution ultérieure** : interface d'administration ou CMS **lorsque la structure
+  éditoriale est stabilisée** et le besoin réel validé. **Ne pas construire un CMS
+  complet avant le premier test utilisateur.**
+- **Moment limite** : orientation d'auteur avant la tranche T3 ; décision CMS avant la
+  tranche T5.
+
+---
+
+## Questions pédagogiques et opérationnelles (à trancher avant la bêta)
+
+Ces questions doivent être tranchées **avant la bêta** (tranche T8, voir
+[ROADMAP.md](ROADMAP.md)). Elles conditionnent la charge opérationnelle et la qualité
+de l'accompagnement collectif.
+
+### Q6 — Charge de travail hebdomadaire réaliste recommandée
+- **Question** : quelle charge hebdomadaire recommander à une participante (heures/semaine) ?
+- **Raison** : cadre les attentes et le rythme sans créer de promesse de résultat.
+- **Options** : (a) fourchette basse « compatible emploi » ; (b) fourchette intensive
+  « sprint 30 jours » ; (c) deux rythmes proposés.
+- **Recommandation provisoire** : (c) — proposer deux rythmes, sans promesse automatique.
+- **Moment limite** : avant la bêta (T8).
+
+### Q7 — Organisation des lives et hot seats
+- **Question** : fréquence, format et animation des lives collectifs et hot seats ?
+- **Raison** : pilier de l'assistance **collective** et de la charge d'équipe.
+- **Options** : (a) live hebdo + hot seats mensuels ; (b) rythme bimensuel ; (c) à la
+  demande selon volume.
+- **Recommandation provisoire** : (a) au démarrage, à ajuster selon la charge observée.
+- **Moment limite** : avant la bêta (T8).
+
+### Q8 — Délai et limites de correction
+- **Question** : délai cible de correction, **nombre de nouvelles soumissions
+  incluses**, règles d'**escalade** vers l'humain, **responsabilités précises** de
+  l'équipe ?
+- **Raison** : éviter toute obligation de correction individuelle **illimitée** (voir
+  [PEDAGOGY.md](PEDAGOGY.md) §12).
+- **Options** : (a) délai fixe + quota de soumissions incluses + échantillonnage ;
+  (b) correction aux seuls checkpoints ; (c) mix checkpoints + hot seats.
+- **Recommandation provisoire** : (c) — checkpoints + hot seats, avec délai cible et
+  quota explicites.
+- **Moment limite** : avant la bêta (T8).
+
+### Q9 — Taille des groupes alpha et bêta
+- **Question** : combien de testeuses en alpha (T4) et en bêta (T8) ?
+- **Raison** : équilibre entre signal pédagogique et charge.
+- **Options** : (a) alpha 3-5 / bêta 10-20 ; (b) alpha 5 / bêta 30+.
+- **Recommandation provisoire** : (a) — alpha **3 à 5**, bêta restreinte au début.
+- **Moment limite** : alpha avant T4 ; bêta avant T8.
+
+### Q10 — Cas-école principal de la première boucle
+- **Question** : quel cas-école sert la première boucle et l'alpha (salle de sport,
+  coach, panneaux solaires) ?
+- **Raison** : la première boucle a besoin d'**un** cas-école exemplaire et complet.
+- **Options** : (a) salle de sport ; (b) coach sport et nutrition ; (c) panneaux solaires.
+- **Recommandation provisoire** : (a) **salle de sport** (cas local très lisible), à
+  confirmer.
+- **Moment limite** : avant la tranche T3.
+
+### Q11 — Conservation et anonymisation des données client déposées
+- **Question** : quelle politique de **conservation** et d'**anonymisation** des données
+  d'un vrai client déposées en Mode Terrain ?
+- **Raison** : protection des données et responsabilité (RGPD, France).
+- **Options** : (a) anonymisation par défaut + durée de conservation limitée ;
+  (b) conservation liée à la durée d'accès (1 an) ; (c) au choix de la participante.
+- **Recommandation provisoire** : (a) — anonymisation par défaut et durée limitée ; à
+  cadrer avec une base légale claire.
+- **Moment limite** : avant le Mode Terrain (T11), au plus tard.
+
+### Q12 — Place du CRM de prospection
+- **Question** : le CRM de prospection est-il un **outil intégré** à la plateforme ou un
+  **modèle externe** recommandé en V1 ?
+- **Raison** : impacte la charge de développement et l'expérience de suivi.
+- **Options** : (a) **modèle externe** recommandé (tableur/outil tiers) en V1 ;
+  (b) CRM **léger intégré** ; (c) intégration d'un CRM tiers.
+- **Recommandation provisoire** : (a) — **modèle externe** en V1 pour lancer vite,
+  intégration ultérieure si le besoin est avéré.
+- **Moment limite** : avant la tranche T9 (Rail commercial).

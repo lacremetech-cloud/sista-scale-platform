@@ -21,6 +21,7 @@ fondateurs avant d'agir.
   - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
   - [docs/ROADMAP.md](docs/ROADMAP.md)
   - [docs/CONTENT-MODEL.md](docs/CONTENT-MODEL.md)
+  - [docs/METRICS.md](docs/METRICS.md)
   - [docs/OPEN-QUESTIONS.md](docs/OPEN-QUESTIONS.md)
   - [docs/adr/README.md](docs/adr/README.md)
 - Un changement qui contredit un document fondateur n'est pas valide tant que le

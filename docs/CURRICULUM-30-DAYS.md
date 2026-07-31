@@ -39,6 +39,54 @@ Pour éviter toute confusion, le vocabulaire suivant est **normatif** :
 - Le **mindset** est transversal : les blocages émotionnels listés par Étape sont
   traités **au moment où ils apparaissent**, pas seulement en introduction.
 
+## Structure en double rail (déblocage par compétence)
+
+Après validation de l'**Étape 2**, les deux rails **s'ouvrent simultanément** et
+progressent indépendamment. Les prérequis sont fondés sur les **compétences
+nécessaires**, **jamais sur l'ordre numérique** des Étapes.
+
+| Rail | Étapes | Prérequis (par compétence) |
+|------|--------|----------------------------|
+| **Commercial** | Étape 3 (trouver et approcher), Étape 4 (vendre et signer) | Étape 3 : acquis de l'Étape 2. Étape 4 : acquis commerciaux nécessaires (offre + prospection engagée). |
+| **Delivery** | Étape 5 (comprendre le marché), Étape 6 (construire le système), Étape 7 (créer/configurer les publicités), Étape 8 (piloter et améliorer) | Étape 5 : acquis de l'Étape 2. Étape 6 : étude marketing (Étape 5). Étapes 7-8 : funnel (Étape 6) puis publicités configurées. |
+
+La plateforme **affiche les deux rails et leurs progressions distinctes** : une
+participante peut avancer sur le rail commercial pendant que le rail delivery attend,
+et inversement.
+
+## Modes Terrain et Laboratoire
+
+Le rail delivery n'est **jamais bloqué** par l'absence de client signé (voir
+[PEDAGOGY.md](PEDAGOGY.md) §2 bis). Chaque mission de delivery est réalisable en :
+
+- **Mode Terrain** : avec un **véritable client** signé (ses données, offre, actifs) ;
+- **Mode Laboratoire** : avec un **cas-école complet** fourni par Sista Scale.
+
+Les deux modes permettent de réaliser les missions, produire les livrables, recevoir
+des corrections, **valider les compétences** et progresser. Après signature, la
+participante **convertit ou remplace** progressivement ses livrables Laboratoire par
+des livrables Terrain.
+
+### Dossier client d'un cas-école (Mode Laboratoire)
+
+Chaque cas-école devra ultérieurement fournir un **dossier client réaliste** :
+présentation de l'entreprise · offre · cible · prix et économie · éléments de marque ·
+contraintes · **témoignages fictifs clairement identifiés comme tels** · données
+marketing · objections · objectifs · **budget publicitaire fictif** · actifs
+nécessaires au travail pédagogique. Cas-écoles récurrents : salle de sport, coach sport
+et nutrition, entreprise de panneaux solaires (voir [CONTENT-MODEL.md](CONTENT-MODEL.md)).
+
+## Preuve de compétence et résultat terrain
+
+Chaque Étape distingue deux natures de preuve (voir [PEDAGOGY.md](PEDAGOGY.md) §15 et
+[LEARNING-OUTCOMES.md](LEARNING-OUTCOMES.md)) :
+
+- **Preuve de compétence** (contrôlable) : **valide le parcours et débloque la suite**.
+- **Résultat terrain** (influencé par le marché) : **jalon / indicateur / célébration**,
+  **jamais** une condition automatique de déblocage.
+
+En Mode Laboratoire, la validation « client » devient une **validation sur cas-école**.
+
 ### Rythme indicatif
 
 | Jours | Focalisation |
@@ -192,8 +240,10 @@ La participante **choisit un canal principal et un canal complémentaire** ; ell
 
 **Livrable** : **50 prospects qualifiés + première séquence exécutée** (sur le canal
 principal, avec relances).
-**Validation** : liste de 50 prospects qualifiés, séquence lancée et **mesurée** par
-des actions contrôlables.
+**Validation (preuve de compétence)** : liste de 50 prospects qualifiés, séquence
+**réellement envoyée** et **mesurée** par des actions contrôlables (messages/appels,
+relances).
+**Résultat terrain** (jalon, non requis) : réponses positives, rendez-vous obtenus.
 **Blocages émotionnels prévisibles** : peur de prospecter, peur du rejet, absence de
 réponse, comparaison. Un refus est une **donnée de volume**, pas un jugement.
 **Ressources envisagées** : modèles de messages par canal, script de cold call, trame
@@ -220,8 +270,11 @@ dédiée en fin de document, espace Tutoriels / Aller plus loin, non bloquant).
 - onboarding ;
 - gestion responsable des promesses.
 
-**Livrable** : **simulation validée puis premiers appels réels**.
-**Validation** : simulation conforme à la grille de closing ; posture responsable.
+**Livrable** : **simulation de vente validée** (appels réels analysés lorsqu'ils ont
+lieu).
+**Validation (preuve de compétence)** : simulation conforme à la grille de closing ;
+posture responsable ; appels réellement passés et **analysés**.
+**Résultat terrain** (jalon, non requis) : proposition acceptée, **client signé**.
 **Blocages émotionnels prévisibles** : peur de vendre, peur de « déranger », peur de
 promettre trop, panique en rendez-vous.
 **Ressources envisagées** : grille de découverte, banque d'objections/réponses,
@@ -231,7 +284,8 @@ modèle de proposition, checklist onboarding client.
 
 ## Étape 5 — Comprendre le marché du client
 
-**Résultat visé** : produire une étude marketing exploitable pour le delivery.
+**Résultat visé** : produire une étude marketing exploitable pour le delivery, sur un
+**client réel (Mode Terrain)** ou un **cas-école (Mode Laboratoire)**.
 
 **Missions (thèmes)** :
 - étude marketing ;
@@ -243,10 +297,12 @@ modèle de proposition, checklist onboarding client.
 - objections ;
 - angles ;
 - usage encadré de l'IA ;
-- validation avec le client.
+- validation (avec le **client** en Terrain, sur la **grille d'étude** en Laboratoire).
 
 **Livrable** : **étude marketing complète**.
-**Validation** : étude exploitable pour rédiger/cibler, validée par le client.
+**Validation (preuve de compétence)** : étude exploitable pour rédiger/cibler, conforme
+à la **grille d'étude** (Laboratoire) — en Terrain, validée en plus **avec le client**
+(résultat terrain).
 **Blocages émotionnels prévisibles** : peur de mal comprendre le client, doute sur la
 légitimité à « conseiller » un professionnel du secteur.
 **Ressources envisagées** : trame d'étude marketing, prompts IA encadrés, grille
@@ -272,7 +328,8 @@ d'angles, questionnaire de validation client.
 - tests de bout en bout.
 
 **Livrable** : **funnel fonctionnel testé**.
-**Validation** : un lead test traverse tout le tunnel jusqu'au CRM.
+**Validation (preuve de compétence)** : un **lead test** traverse tout le tunnel
+jusqu'au CRM (test technique contrôlable, valable en Terrain comme en Laboratoire).
 **Blocages émotionnels prévisibles** : peur de la technique, perfectionnisme sur le
 design, peur de « casser » quelque chose.
 **Ressources envisagées** : modèles de pages, bibliothèque d'emails, tutoriels
@@ -300,8 +357,11 @@ Systeme.io et CRM, checklist de test bout en bout.
 - contrôle avant lancement.
 
 **Livrable** : **trois concepts publicitaires + campagne prête à lancer**.
-**Validation** : campagne conforme aux règles, checklist de contrôle validée avant
-lancement.
+**Validation (preuve de compétence)** : campagne **configurée et conforme** aux règles,
+checklist de contrôle validée **avant** lancement (le lancement réel n'est **pas** une
+condition de validation).
+**Résultat terrain** (jalon, non requis) : campagne lancée, leads générés, campagne
+rentable.
 **Blocages émotionnels prévisibles** : peur de dépenser en publicité, peur du refus de
 compte, panique face aux règles Meta.
 **Ressources envisagées** : modèles de scripts et de statiques, guide Business Manager
@@ -311,7 +371,8 @@ compte, panique face aux règles Meta.
 
 ## Étape 8 — Délivrer, suivre et améliorer
 
-**Résultat visé** : piloter la génération de leads et améliorer les résultats.
+**Résultat visé** : piloter la génération de leads et améliorer le système, **réel
+(Terrain)** ou **simulé (Laboratoire)**.
 
 **Missions (thèmes)** :
 - réception des leads ;
@@ -320,14 +381,18 @@ compte, panique face aux règles Meta.
 - KPI ;
 - diagnostic ;
 - reporting ;
-- point client ;
+- point client (réel en Terrain, simulé en Laboratoire) ;
 - amélioration ;
 - fidélisation ;
 - recommandation ;
 - transition vers le **Parcours Infopreneur**.
 
 **Livrable final** : **système complet + plan de pilotage**.
-**Validation** : KPI suivis, un cycle d'amélioration documenté, point client tenu.
+**Validation (preuve de compétence)** : KPI suivis, un cycle d'amélioration documenté,
+reporting produit et **point client préparé** (tenu réellement en Terrain, simulé en
+Laboratoire).
+**Résultat terrain** (jalon, non requis) : leads réels générés, client fidélisé,
+recommandation obtenue.
 **Blocages émotionnels prévisibles** : panique face à une campagne décevante, peur de
 mal délivrer, perte de motivation après le lancement.
 **Ressources envisagées** : modèle de reporting, grille de KPI, trame de point client,

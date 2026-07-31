@@ -26,6 +26,23 @@ compétences les plus avancées (publicité, optimisation).
 Chaque compétence est décrite par : **savoir-faire · preuve ou livrable · critère de
 réussite · niveau d'autonomie attendu**.
 
+## Preuve de compétence ≠ résultat terrain
+
+Une compétence est validée par une **preuve de compétence** — un élément
+**contrôlable** par la participante (simulation, livrable, configuration, test
+technique, exercice sur cas-école, appel analysé, messages envoyés, décisions
+argumentées). Les **résultats terrain** (réponse positive, rendez-vous, proposition
+acceptée, client signé, leads générés, campagne rentable) sont des **jalons** et des
+**indicateurs**, **jamais** une condition automatique de validation (voir
+[PEDAGOGY.md](PEDAGOGY.md) §15). Toute compétence de delivery est démontrable en **Mode
+Terrain** (client réel) **ou** en **Mode Laboratoire** (cas-école).
+
+## Double rail
+
+Les compétences commerciales (**C1.x**, Étapes 3-4) et delivery (**C2.x**, Étapes 5-8)
+se valident **en parallèle** après l'Étape 2 ; leurs prérequis sont fondés sur les
+compétences, pas sur l'ordre numérique (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
+
 ---
 
 ## Bloc 0 — Cadre et posture
@@ -101,21 +118,24 @@ réussite · niveau d'autonomie attendu**.
 ### C1.7 — Vendre et signer
 - **Savoir-faire** : mener un appel de découverte, présenter, traiter les objections,
   proposer, contractualiser, encaisser, onboarder.
-- **Preuve** : simulation validée puis premiers appels réels ; à terme, proposition
-  et éléments de contrat.
+- **Preuve (compétence)** : simulation validée ; appels réellement passés et
+  **analysés** ; proposition et éléments de contrat produits.
 - **Critère** : simulation conforme à la grille de closing ; posture responsable des
   promesses.
+- **Résultat terrain** (jalon, non requis) : proposition acceptée, client signé.
 - **Autonomie** : A2 → A3.
 
 ---
 
 ## Bloc delivery
 
-### C2.1 — Réaliser une étude marketing du client
+### C2.1 — Réaliser une étude marketing (client réel ou cas-école)
 - **Savoir-faire** : analyser cible, offre, concurrence, douleurs, désirs,
-  objections, angles ; usage encadré de l'IA ; validation avec le client.
-- **Preuve** : étude marketing complète.
-- **Critère** : étude exploitable pour rédiger et cibler, validée par le client.
+  objections, angles ; usage encadré de l'IA ; validation sur grille (Laboratoire) ou
+  avec le client (Terrain).
+- **Preuve (compétence)** : étude marketing complète, conforme à la **grille d'étude**.
+- **Critère** : étude exploitable pour rédiger et cibler.
+- **Résultat terrain** (jalon, non requis) : étude validée par un client réel.
 - **Autonomie** : A3.
 
 ### C2.2 — Construire le système d'acquisition
@@ -125,31 +145,38 @@ réussite · niveau d'autonomie attendu**.
 - **Critère** : un lead test traverse tout le tunnel jusqu'au CRM.
 - **Autonomie** : A2 → A3.
 
-### C2.3 — Créer et lancer des publicités
+### C2.3 — Créer et configurer des publicités
 - **Savoir-faire** : angles et concepts publicitaires, statiques et vidéos, scripts,
   règles publicitaires, Business Manager, pixel et événements, campagne, ciblage,
   budget, contrôle avant lancement.
-- **Preuve** : **trois concepts publicitaires** + campagne prête à lancer.
+- **Preuve (compétence)** : **trois concepts publicitaires** + campagne **configurée et
+  prête à lancer**.
 - **Critère** : campagne conforme aux règles, checklist de contrôle validée avant
-  lancement.
+  lancement (le lancement réel n'est pas requis pour valider).
+- **Résultat terrain** (jalon, non requis) : campagne lancée, leads générés, rentabilité.
 - **Autonomie** : A2.
 
 ### C2.4 — Délivrer, suivre et améliorer
 - **Savoir-faire** : réception et transmission des leads, suivi commercial, KPI,
   diagnostic, reporting, point client, amélioration, fidélisation, recommandation.
-- **Preuve** : **système complet + plan de pilotage** (reporting client).
-- **Critère** : KPI suivis, un cycle d'amélioration documenté, point client tenu.
+- **Preuve (compétence)** : **système complet + plan de pilotage** ; reporting produit ;
+  point client **préparé** (tenu réellement en Terrain, simulé en Laboratoire).
+- **Critère** : KPI suivis, un cycle d'amélioration documenté, reporting exploitable.
+- **Résultat terrain** (jalon, non requis) : leads réels, fidélisation, recommandation.
 - **Autonomie** : A2 → A3.
 
 ---
 
 ## Résultat global attendu
 
-À la sortie du parcours principal, la participante est capable de :
+À la sortie du parcours principal, la participante sort avec :
 
-> **signer un client puis de lui générer des prospects** via un système complet
-> (offre → prospection → closing → étude → funnel → publicités → CRM → suivi →
-> optimisation), en autonomie encadrée, avec un jugement propre sur l'usage de l'IA.
+> une **offre construite**, une **prospection active**, une **compétence commerciale
+> démontrée** et un **système d'acquisition complet qu'elle sait construire, tester et
+> piloter** (offre → prospection → closing → étude → funnel → publicités → CRM → suivi
+> → optimisation), en autonomie encadrée, avec un jugement propre sur l'usage de l'IA.
 
-Ce résultat global n'est **pas** une garantie de revenu : il décrit une **capacité
-observable**, démontrée par les livrables validés ci-dessus.
+La **signature d'un client** reste l'**objectif terrain prioritaire**, **sans être
+garantie**. Ce résultat global n'est **pas** une garantie de revenu : il décrit une
+**capacité observable**, démontrée par les **preuves de compétence** validées ci-dessus
+(les résultats terrain sont des jalons, pas des conditions).

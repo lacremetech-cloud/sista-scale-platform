@@ -24,22 +24,26 @@ Une mission est l'unité d'action. Champs :
 | `objectif` | ✅ | Objectif concret de la mission. |
 | `resultat_attendu` | ✅ | Ce que la participante obtient à la fin. |
 | `duree_indicative` | ✅ | Estimation de temps (indicative, non contractuelle). |
-| `prerequis` | ⬜ | Missions ou acquis nécessaires. |
-| `texte` | ✅ | Cours écrit en **HTML** (assaini au rendu). |
+| `rail` | ⬜ | `commercial` / `delivery` / `transverse` (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)). |
+| `prerequis_competences` | ⬜ | Compétences requises (par compétence, **pas** par ordre numérique). |
+| `modes` | ⬜ | `terrain` et/ou `laboratoire` (missions de delivery ; défaut : les deux). |
+| `texte` | ✅ | Cours riche **rédigé au format d'auteur** (Markdown/MDX ou données structurées) et **rendu en HTML** (assaini). Voir « Format d'auteur vs format affiché ». |
 | `video` | ⬜ | Vidéo courte intégrée (Bunny Stream envisagé). |
 | `schema` | ⬜ | Schéma, illustration ou mind map si utile. |
-| `exemples` | ✅ | **Au moins trois** exemples concrets. |
+| `exemples` | ⬜ | Exemples **proportionnés** : ≥ 3 niches sur un concept stratégique important ; 1 cas guidé possible sur un tutoriel strictement technique ; jamais d'exemple « de remplissage » (voir [PEDAGOGY.md](PEDAGOGY.md) §7). |
 | `action` | ✅ | Action immédiate à réaliser. |
-| `livrable` | ✅ | Livrable produit par l'action. |
-| `criteres` | ✅ | Critères de validation du livrable. |
+| `livrable` | ✅ | Livrable produit par l'action (Terrain ou Laboratoire). |
+| `preuve_competence` | ✅ | Éléments **contrôlables** validant la compétence (débloque la suite). |
+| `resultat_terrain` | ⬜ | Résultats influencés par le marché (jalon/indicateur, **jamais** condition de déblocage). |
+| `criteres` | ✅ | Critères de validation de la **preuve de compétence**. |
 | `quiz` | ⬜ | Quiz de vérification (correction automatique). |
 | `soutien_mindset` | ⬜ | Bloc mindset contextuel (voir ci-dessous). |
 | `citation` | ⬜ | Citation typée (voir ci-dessous), si elle apporte vraiment. |
 | `ressources` | ⬜ | Modèles, trames, checklists associés. |
 | `tutoriels_associes` | ⬜ | Liens vers les tutoriels utiles. |
 | `approfondissements` | ⬜ | Liens « Aller plus loin ». |
-| `mode_correction` | ✅ | `automatique` / `assistée` / `humaine` (un ou plusieurs). |
-| `deblocage` | ✅ | Ce que la validation débloque. |
+| `mode_correction` | ✅ | `automatique` / `assistée` / `humaine` (un ou plusieurs ; voir matrice [PEDAGOGY.md](PEDAGOGY.md) §12). |
+| `deblocage` | ✅ | Ce que la validation débloque (par compétence). |
 | `version` | ✅ | Version éditoriale du contenu. |
 | `statut_editorial` | ✅ | `brouillon` / `en_revue` / `publie` / `archive`. |
 
@@ -110,6 +114,49 @@ sur l'auteur, utiliser `maxime_populaire` ou `reformulation`, ou ne pas l'inclur
 - Chaque cours et mission porte une **version** éditoriale.
 - Les mises à jour de contenu font partie de l'offre (accès un an aux mises à jour) ;
   le versionnage permet de tracer les évolutions sans casser la progression.
+
+## Format d'auteur vs format affiché
+
+Le **format affiché** (ce que lit la participante) ne dicte pas le **format d'auteur**
+(comment le contenu est écrit et stocké). La participante lit un **véritable cours
+agréable** sur la plateforme ; cela **n'impose pas** de stocker du HTML brut.
+
+| Aspect | Choix (orientation V1) |
+|--------|------------------------|
+| **Format affiché** | pages de cours **riches rendues en HTML**. |
+| **Format d'auteur (recommandé V1)** | **Markdown/MDX** ou **données structurées**, **versionnés dans Git**. |
+| **État participante** (progression, réponses, livrables) | **Supabase**. |
+| **Vidéos** | **Bunny Stream**. |
+| **Médias et fichiers de livrables** | **stockage privé** dédié. |
+
+Le contenu éditorial est ainsi **versionné dans le dépôt** (efficace avec Claude
+Code), tandis que l'état de la participante vit dans la base. Le choix de source de
+stockage / CMS reste une question ouverte (voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)
+et [ARCHITECTURE.md](ARCHITECTURE.md)).
+
+## Objet **cas-école** (dossier client — Mode Laboratoire)
+
+Un cas-école alimente le **Mode Laboratoire** (voir [PEDAGOGY.md](PEDAGOGY.md) §2 bis).
+Il devra ultérieurement fournir un **dossier client réaliste** :
+
+| Champ | Description |
+|-------|-------------|
+| `presentation` | Présentation de l'entreprise. |
+| `offre` | Offre du client. |
+| `cible` | Cible visée. |
+| `prix_economie` | Prix et économie de l'offre. |
+| `elements_marque` | Éléments de marque (ton, visuels de référence). |
+| `contraintes` | Contraintes du client. |
+| `temoignages_fictifs` | Témoignages **fictifs, clairement identifiés comme tels**. |
+| `donnees_marketing` | Données marketing exploitables. |
+| `objections` | Objections types. |
+| `objectifs` | Objectifs du client. |
+| `budget_pub_fictif` | Budget publicitaire **fictif**. |
+| `actifs` | Actifs nécessaires au travail pédagogique. |
+
+Cas-écoles récurrents : **salle de sport**, **coach sport et nutrition**, **entreprise
+de panneaux solaires**. Tout élément fictif (témoignages, budgets) est **explicitement
+signalé** comme tel pour ne jamais tromper.
 
 ## Séparation des espaces
 

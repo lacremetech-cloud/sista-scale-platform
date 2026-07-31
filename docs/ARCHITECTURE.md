@@ -57,8 +57,10 @@ Hébergement / déploiement  (Vercel)                       🟡
 - Contraintes de conception dès le départ : **accessibilité** (contrastes, clavier,
   ARIA), **responsive mobile d'abord**, sobriété visuelle, thématisation marque
   blanche.
-- Rendu des cours **HTML** de façon sûre (contenu éditorial, voir
-  [CONTENT-MODEL.md](CONTENT-MODEL.md)) — assainissement du HTML à prévoir.
+- **Format d'auteur ≠ format affiché** : la participante lit un **cours riche rendu en
+  HTML**, mais le contenu est **rédigé et versionné au format d'auteur** (Markdown/MDX
+  ou données structurées **dans Git**, orientation V1), **pas** en HTML brut. Rendu sûr
+  (assainissement) à prévoir. Voir [CONTENT-MODEL.md](CONTENT-MODEL.md).
 
 ### Backend / API 🟡
 - Logique côté serveur via les **routes serveur de Next.js** (orientation), à
@@ -72,15 +74,18 @@ Hébergement / déploiement  (Vercel)                       🟡
 - Sécurité : sessions, protection des routes admin, moindre privilège.
 
 ### Base de données 🟡
-- **PostgreSQL via Supabase**. **Aucune base créée pendant la fondation.**
-- Le modèle de données devra refléter [CONTENT-MODEL.md](CONTENT-MODEL.md) (cours,
-  missions, quiz, livrables, progression, corrections, citations).
+- **PostgreSQL via Supabase** pour l'**état de la participante** (progression, réponses,
+  livrables, corrections). **Aucune base créée pendant la fondation.**
+- Le **contenu éditorial** (cours, missions) vit **hors base**, versionné dans Git
+  (format d'auteur) ; la base porte l'**état**, pas le contenu source.
+- Le modèle de données devra refléter [CONTENT-MODEL.md](CONTENT-MODEL.md).
 - **Règle permanente** : ne jamais modifier une migration déjà appliquée ; toute
   évolution passe par une nouvelle migration (voir [CLAUDE.md](../CLAUDE.md)).
 
 ### Stockage 🟡
-- **Supabase Storage** envisagé pour les livrables et médias non vidéo.
-- Contrôle d'accès par rôle ; pas d'exposition publique par défaut.
+- **Stockage privé** (Supabase Storage envisagé) pour les **médias et fichiers de
+  livrables**.
+- Contrôle d'accès par rôle ; **pas d'exposition publique par défaut**.
 
 ### Vidéos 🟡
 - **Bunny Stream** envisagé pour l'hébergement et la lecture des vidéos courtes
@@ -141,10 +146,19 @@ ligne, automatisations d'emails et de progression, et administration efficace.
 
 ## Compatibilité marque blanche 🟡
 
-- Thème visuel, textes de marque et certains contenus paramétrables.
-- Le cœur générique n'emploie pas de langage religieux (voir [VISION.md](VISION.md)).
-- Séparer nettement « contenu générique réutilisable » et « personnalisation de
-  marque ».
+La compatibilité marque blanche est **préparée**, pas **construite** en V1.
+
+**Prévu en V1** :
+- **design tokens** (couleurs, typographie, logo) ;
+- **textes de marque configurables** ;
+- **séparation** nette entre « contenu générique réutilisable » et « personnalisation
+  de marque » ;
+- le cœur générique n'emploie pas de langage religieux (voir [VISION.md](VISION.md)).
+
+**Explicitement hors V1** :
+- **pas de multitenancy complet** ;
+- **pas de portail multi-marques** ;
+- **aucune complexité technique anticipée** sans **client marque blanche réel**.
 
 > Chaque orientation 🟡 ci-dessus devra faire l'objet d'un ADR argumenté avant
 > implémentation.

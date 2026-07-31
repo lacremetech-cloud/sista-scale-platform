@@ -17,20 +17,61 @@ s'appliquent à chaque cours, chaque mission et chaque interface.
 
 ## 2. Double rail pédagogique
 
-Le parcours avance sur deux rails **parallèles**, pas séquentiels.
+Le parcours avance sur deux rails **réellement parallèles**, pas séquentiels. Après
+validation de l'**Étape 2** (Marché + Offre), les deux rails **s'ouvrent simultanément**
+et progressent indépendamment.
 
 ### Rail commercial
 Choisir une niche → construire une offre → constituer une liste → prospecter →
 relancer → obtenir des rendez-vous → vendre → signer.
+**Étapes 3 et 4.**
 
 ### Rail delivery
-Étudier le marché → rédiger → construire le funnel → créer les publicités → lancer
-Meta Ads → connecter le CRM → suivre les leads → analyser et optimiser.
+Étudier le marché → rédiger → construire le funnel → créer les publicités →
+configurer Meta Ads → connecter le CRM → suivre les leads → analyser et optimiser.
+**Étapes 5 à 8.**
 
-**Règle clé** : la participante ne doit **pas** attendre de maîtriser tout le delivery
-avant de commencer la prospection. Les deux rails progressent ensemble : la
-prospection commence **tôt**, dès que l'offre et la première liste existent, sans
-attendre le funnel, les publicités ni le reste du delivery.
+**Règles clés** :
+
+- La participante ne doit **pas** attendre de maîtriser tout le delivery avant de
+  commencer la prospection : la prospection commence **tôt**, dès que l'offre et la
+  première liste existent.
+- Les prérequis sont fondés sur les **compétences nécessaires**, **jamais sur l'ordre
+  numérique** des Étapes. Ainsi l'Étape 3 (rail commercial) et l'Étape 5 (rail
+  delivery) sont **toutes deux** accessibles après l'Étape 2 ; l'Étape 4 dépend des
+  acquis commerciaux ; l'Étape 6 dépend de l'étude marketing (Étape 5) ; la
+  configuration finale et le pilotage (Étapes 7-8) dépendent du funnel et des
+  publicités.
+- La plateforme **affiche les deux rails** et leurs **progressions distinctes** (voir
+  [PRODUCT-SPEC.md](PRODUCT-SPEC.md)) ; une participante peut avancer dans un rail
+  pendant que l'autre attend.
+
+## 2 bis. Modes d'exécution : Terrain et Laboratoire
+
+Le rail delivery ne doit **jamais** être bloqué par l'absence de client signé. Deux
+modes d'exécution coexistent pour chaque mission concernée.
+
+- **Mode Terrain** : la participante utilise les **données, l'offre et les actifs d'un
+  véritable client** qu'elle a signé.
+- **Mode Laboratoire** : tant qu'elle n'a pas signé, elle travaille sur un **cas-école
+  complet** fourni par Sista Scale.
+
+Les **deux modes** permettent de : réaliser les missions, produire les livrables,
+recevoir des corrections, **valider les compétences** et progresser dans le rail
+delivery. Aucune participante ne doit être **bloquée** dans son apprentissage du
+delivery parce qu'elle n'a pas encore signé.
+
+Lorsqu'une participante signe un client, elle peut **convertir ou remplacer
+progressivement** ses livrables Laboratoire par des livrables Terrain.
+
+**Cas-écoles récurrents** (Mode Laboratoire) :
+
+- une **salle de sport** souhaitant davantage d'adhérents ;
+- un **coach** vendant une formation sport et nutrition ;
+- une **entreprise de panneaux solaires** souhaitant davantage de chantiers.
+
+Le détail du dossier client d'un cas-école est décrit dans
+[CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md) et [CONTENT-MODEL.md](CONTENT-MODEL.md).
 
 ## 3. Progression
 
@@ -99,8 +140,17 @@ l'utiliser.
 
 ## 7. Rôle des exemples
 
-- Chaque mission comporte **au moins trois exemples** concrets.
-- Les trois exemples récurrents de référence :
+La règle des exemples est **proportionnée** : de la variété là où elle éclaire, pas du
+remplissage.
+
+- Chaque **concept stratégique ou pédagogique important** comporte **au moins trois
+  exemples** de **niches différentes**.
+- Un **tutoriel strictement technique** peut n'utiliser **qu'un seul cas guidé de bout
+  en bout**, puis proposer des variantes **si** elles améliorent la compréhension.
+- **Aucun exemple ne doit être ajouté uniquement pour remplir une règle** : un exemple
+  qui n'apporte rien alourdit la formation et doit être retiré.
+- Les trois exemples récurrents de référence (voir aussi les cas-écoles du Mode
+  Laboratoire, §2 bis) :
   - une **salle de sport** qui veut davantage d'adhérents ;
   - un **coach** qui vend une formation sport et nutrition ;
   - une **entreprise de panneaux solaires** qui veut davantage de chantiers.
@@ -111,7 +161,9 @@ l'utiliser.
 
 Une mission mobilise plusieurs formats complémentaires :
 
-- un **cours écrit en HTML** ;
+- un **cours riche** lisible directement sur la plateforme (rendu en HTML ; le format
+  d'auteur est distinct, voir [ARCHITECTURE.md](ARCHITECTURE.md) et
+  [CONTENT-MODEL.md](CONTENT-MODEL.md)) ;
 - une **vidéo courte** ;
 - un **schéma, une illustration ou une mind map** lorsqu'ils améliorent la
   compréhension ;
@@ -152,20 +204,45 @@ Trois espaces de contenu, clairement séparés :
 
 Un contenu avancé ne doit jamais alourdir le chemin critique.
 
-## 12. Correction : automatique, assistée et humaine
+## 12. Matrice de correction (charge opérationnelle maîtrisée)
 
-Trois modes de correction, du plus léger au plus encadrant :
+La correction est conçue pour **limiter la charge opérationnelle** de la fondatrice et
+de l'équipe. Trois paliers, du plus léger au plus encadrant :
 
-- **Automatique** : quiz et vérifications à réponse déterministe, feedback immédiat.
-- **Assistée par IA** : l'assistant pédagogique donne un premier retour structuré sur
-  un livrable (forces, points à corriger, prochaine action), sans se substituer au
-  jugement humain.
-- **Humaine encadrée** : corrections encadrées par l'équipe sur les livrables clés,
-  dans le cadre de l'assistance **collective** (pas d'accompagnement individuel
-  personnel de la fondatrice dans cette offre).
+### Correction automatique
+- quiz déterministes ;
+- contrôles de complétude (le livrable contient-il les éléments attendus ?) ;
+- vérifications techniques simples.
 
-Chaque mission indique quel(s) mode(s) de correction s'appliquent à son livrable
-(voir [CONTENT-MODEL.md](CONTENT-MODEL.md)).
+### Correction assistée par IA
+- première lecture du livrable ;
+- retour fondé sur une **grille explicite et versionnée** : forces, critères manquants,
+  prochaine action, proposition de révision.
+- L'IA **ne valide jamais seule** un livrable critique lorsque sa **confiance est
+  faible** ; elle escalade alors vers l'humain.
+- Les retours IA doivent être **auditables** (grille versionnée, journalisation).
+
+### Correction humaine ciblée
+Réservée aux **checkpoints critiques**, aux **cas incertains** (faible confiance IA) ou
+à un **échantillonnage qualité**. Elle **n'est pas nécessairement réalisée par la
+fondatrice** : elle peut être assurée par l'**équipe pédagogique** ou traitée en **hot
+seat collectif**.
+
+**Checkpoints humains envisagés** :
+1. fiche Marché + Offre ;
+2. simulation ou preuve commerciale ;
+3. étude marketing ;
+4. système final / plan de pilotage.
+
+L'offre collective **ne crée pas** une obligation de correction individuelle illimitée :
+la correction humaine est **bornée** aux checkpoints et à l'échantillonnage, et relève
+de l'assistance **collective** (pas d'accompagnement individuel personnel de la
+fondatrice dans cette offre).
+
+Chaque mission indique quel(s) palier(s) de correction s'appliquent à son livrable
+(voir [CONTENT-MODEL.md](CONTENT-MODEL.md)). Les paramètres opérationnels (délais,
+volume inclus, règles d'escalade, organisation des hot seats) sont à trancher avant la
+bêta (voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)).
 
 ## 13. Posture sur l'IA
 
@@ -208,3 +285,30 @@ compétence qui s'entraîne, pas comme un talent inné.
 - **Diagnostic de prospection sans dépendance** : la plateforme pourra proposer un
   diagnostic de prospection (où ça bloque, quoi ajuster), mais il doit renforcer
   l'autonomie et **ne pas créer de dépendance** à l'assistant.
+
+## 15. Preuve de compétence et résultat terrain
+
+Une compétence ne doit **jamais** dépendre d'un résultat que la participante ne
+contrôle pas. On distingue donc deux natures de preuve.
+
+### Preuve de compétence (contrôlable par la participante)
+Simulation · livrable · configuration · test technique · exercice sur cas-école ·
+appel analysé · messages réellement envoyés · décisions argumentées.
+→ **C'est elle qui valide le parcours et débloque la suite.**
+
+### Résultat terrain (influencé par le marché)
+Réponse positive · rendez-vous obtenu · proposition acceptée · client signé · leads
+générés · campagne rentable.
+→ **C'est un jalon, un indicateur et une célébration**, jamais une **condition
+automatique de déblocage**.
+
+Ce principe corrige toute formulation qui exigerait un client réel pour progresser
+(« validée par le client », « point client tenu », « client signé », lancement réel de
+campagne, rendez-vous obtenu comme condition). En **Mode Laboratoire**, la validation
+« client » devient une **validation sur cas-école** (grille de conformité) ; en **Mode
+Terrain**, le retour client réel s'y **ajoute** comme résultat terrain.
+
+**Résultat global visé** : la participante sort avec une **offre construite**, une
+**prospection active**, une **compétence commerciale démontrée** et un **système
+d'acquisition complet qu'elle sait construire, tester et piloter**. La **signature d'un
+client** reste l'**objectif terrain prioritaire**, sans être **garantie**.

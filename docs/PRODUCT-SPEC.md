@@ -65,7 +65,15 @@ Cette liste est la **tranche verticale de référence** du produit.
 - Une mission a un **état** par participante : verrouillée, disponible, en cours,
   en attente de correction, validée.
 - La validation d'une mission **débloque** la suivante selon les règles de
-  progression.
+  progression (par **compétence**, voir §9).
+- Une mission de delivery est réalisable en **Mode Terrain** (client réel signé) ou en
+  **Mode Laboratoire** (cas-école fourni). Le produit propose un **sélecteur de mode**
+  par mission ; après signature, la participante peut **convertir** un livrable
+  Laboratoire en livrable Terrain (voir [PEDAGOGY.md](PEDAGOGY.md) §2 bis et
+  [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
+- La validation repose sur une **preuve de compétence** (contrôlable) ; les **résultats
+  terrain** (rendez-vous, signature, leads…) sont des **jalons**, pas des conditions de
+  déblocage (voir [PEDAGOGY.md](PEDAGOGY.md) §15).
 
 ### Format standard d'une mission
 
@@ -73,14 +81,17 @@ Chaque mission peut comprendre :
 
 1. un objectif concret ;
 2. le résultat attendu ;
-3. un cours écrit en HTML ;
+3. un cours riche rendu en HTML (format d'auteur distinct, voir
+   [ARCHITECTURE.md](ARCHITECTURE.md)) ;
 4. une vidéo courte ;
 5. un schéma, une illustration ou une mind map (si utile) ;
-6. au moins trois exemples ;
+6. des exemples **proportionnés** : au moins trois niches sur un concept stratégique
+   important, un seul cas guidé possible sur un tutoriel strictement technique (jamais
+   d'exemple ajouté « pour remplir », voir [PEDAGOGY.md](PEDAGOGY.md) §7) ;
 7. une ressource, un modèle ou un assistant IA ;
 8. une action immédiate ;
-9. un livrable ;
-10. des critères de validation ;
+9. un livrable (Terrain ou Laboratoire) ;
+10. des critères de validation (preuve de compétence) ;
 11. un soutien mindset contextuel ;
 12. une citation pertinente (si elle apporte réellement quelque chose) ;
 13. le déblocage de la suite.
@@ -99,21 +110,32 @@ Chaque mission peut comprendre :
 - Chaque livrable est rattaché à des **critères de validation** explicites.
 - États : brouillon → déposé → en correction → validé / à retravailler.
 
-## 7. Corrections
+## 7. Corrections (matrice)
 
-Trois modes (voir [PEDAGOGY.md](PEDAGOGY.md) §12) :
+Trois paliers, du plus léger au plus encadrant (voir la matrice détaillée dans
+[PEDAGOGY.md](PEDAGOGY.md) §12) :
 
-- **automatique** (quiz) ;
-- **assistée par IA** (premier retour structuré : forces, à corriger, prochaine
-  action) ;
-- **humaine encadrée** (équipe, sur livrables clés, dans un cadre collectif).
+- **automatique** : quiz déterministes, contrôles de complétude, vérifications
+  techniques simples ;
+- **assistée par IA** : première lecture sur **grille versionnée et auditable**
+  (forces, critères manquants, prochaine action, proposition de révision) ; l'IA **ne
+  valide jamais seule** un livrable critique en cas de **confiance faible** — elle
+  escalade ;
+- **humaine ciblée** : réservée aux **checkpoints critiques** (fiche Marché + Offre ;
+  simulation/preuve commerciale ; étude marketing ; système final / plan de pilotage),
+  aux cas incertains ou à un **échantillonnage qualité**. Assurée par l'**équipe
+  pédagogique** ou en **hot seat collectif** — **pas nécessairement** par la fondatrice.
 
-Le mode applicable est défini par mission.
+L'offre collective **ne crée pas** d'obligation de correction individuelle illimitée :
+la correction humaine est **bornée**. Le palier applicable est défini par mission. Les
+paramètres opérationnels (délais, volume, escalade, hot seats) sont à trancher avant la
+bêta (voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)).
 
 ## 8. Progression
 
-- La progression est **visible** en permanence (tableau de bord, avancement par
-  **étape** — Étapes 0 à 8 — et par mission).
+- La progression est **visible** en permanence : tableau de bord affichant **les deux
+  rails** (commercial / delivery) et leurs **progressions distinctes**, avancement par
+  **étape** (Étapes 0 à 8) et par mission.
 - La reprise après interruption ramène la participante à la **prochaine action**.
 - Gamification **sobre** : jalons, déblocages, célébration des livrables ; pas de
   mécanique addictive. Le terme **« Niveaux de progression »** est réservé à cette
@@ -121,7 +143,12 @@ Le mode applicable est défini par mission.
 
 ## 9. Déblocage
 
-- Une mission se débloque quand ses prérequis sont validés.
+- Une mission se débloque quand les **compétences prérequises** sont validées — **pas**
+  selon l'ordre numérique des Étapes. Après l'Étape 2, les rails commercial (Étapes
+  3-4) et delivery (Étapes 5-8) sont **ouverts en parallèle** (voir
+  [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
+- Le déblocage repose sur une **preuve de compétence**, jamais sur un **résultat
+  terrain** (rendez-vous, signature, campagne lancée).
 - Les contenus **Tutoriels**, **Aller plus loin** et **Ressources** restent
   accessibles librement, hors chemin critique.
 
@@ -193,12 +220,24 @@ Le mode applicable est défini par mission.
   encadrées).
 - Rattachés à l'assistance **collective**, pas à un accompagnement individuel.
 
+## 15 bis. Indicateurs
+
+Le produit expose des **indicateurs sobres** (activation, passage à l'action,
+compétence, résultats terrain, santé opérationnelle), décrits dans
+[METRICS.md](METRICS.md). Les **résultats terrain** ne doivent **jamais** être
+confondus avec les **preuves de compétence** : les afficher séparément.
+
 ## 16. Limites de la V1
 
 - Pas de configuration Supabase / Vercel / Bunny / Stripe pendant la fondation.
-- Pas d'accompagnement individuel personnel de la fondatrice.
+- Pas d'accompagnement individuel personnel de la fondatrice ; correction humaine
+  **bornée** (checkpoints + échantillonnage), pas d'obligation individuelle illimitée.
 - Pas de paiement en ligne dans la première tranche applicative (voir
   [ROADMAP.md](ROADMAP.md), le paiement est une tranche ultérieure).
+- **Pas de multitenancy complet ni de portail multi-marques** ; la compatibilité marque
+  blanche se limite aux design tokens, textes configurables et séparation de contenu
+  (voir [ARCHITECTURE.md](ARCHITECTURE.md)). Aucune complexité technique anticipée sans
+  client marque blanche réel.
 - La V1 pédagogique initiale couvre **principalement les Étapes 0 à 2**, sur le
   **Parcours Local**.
 
