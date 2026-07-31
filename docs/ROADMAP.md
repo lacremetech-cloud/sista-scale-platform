@@ -9,8 +9,9 @@ La roadmap est organisée en **tranches verticales** : chaque tranche livre un
 **objectif · inclus · exclu · dépendances · définition de terminé (DoD)**.
 
 > Ordre indicatif. Chaque tranche impliquant une orientation d'architecture doit être
-> précédée d'un ADR (voir [adr/](adr/README.md)). **T1 est terminée ; T2 est
-> implémentée et en validation ; les tranches suivantes ne sont pas engagées.**
+> précédée d'un ADR (voir [adr/](adr/README.md)). **T1 et T2 sont terminées (fusionnées
+> dans `main`) ; T3 est implémentée sur sa branche et en revue ; les tranches suivantes
+> ne sont pas engagées.**
 
 > **Vocabulaire** : les tranches produit sont numérotées **T1…T13** ; elles sont
 > distinctes des **Étapes 0 à 8** de la progression pédagogique
@@ -39,7 +40,7 @@ Laboratoire** et la distinction **preuve de compétence / résultat terrain** (v
 - **DoD** : documents validés, cohérents, liens valides, aucun secret. **Fusionnée dans
   `main`.**
 
-## T2 — Socle visuel et ADR techniques 🔄 (implémentée, en validation)
+## T2 — Socle visuel et ADR techniques ✅ (terminée)
 
 - **Objectif** : initialiser l'application et acter les choix de stack.
 - **Inclus** : **Next.js 16**, **TypeScript strict**, **Tailwind 3**, conventions,
@@ -48,22 +49,28 @@ Laboratoire** et la distinction **preuve de compétence / résultat terrain** (v
 - **Exclu** : auth, contenus dynamiques, **aucun multitenant complet**.
 - **Dépendances** : T1 ; ADR de stack (acté).
 - **DoD** : app buildable, lint/typecheck/tests/build verts, accessibilité (WCAG AA de
-  base) et responsive, tokens de marque en place. **Preview Vercel à connecter** ; la PR
-  reste **non fusionnée** tant que la preview et la validation finale ne sont pas
-  obtenues.
+  base) et responsive, tokens de marque en place. **Fusionnée dans `main`** ; preview
+  Vercel connectée.
 
-## T3 — Première boucle participante complète (tranche suivante)
+## T3 — Première boucle participante complète 🔄 (implémentée, en revue)
 
 - **Objectif** : rendre jouable une **première boucle de bout en bout** sur **une
   mission complète de l'Étape 0**, testable par une utilisatrice.
-- **Inclus** : authentification ; tableau de bord minimal ; page de mission ; cours
-  rendu ; quiz minimal ; réponse ou **livrable texte/lien** ; **feedback minimal** ;
-  progression ; déblocage.
-- **Exclu** : vidéos hébergées, correction IA avancée, paiement, administration riche.
-- **Dépendances** : T2 ; ADR auth (Supabase Auth envisagé) ; [CONTENT-MODEL.md](CONTENT-MODEL.md).
-- **DoD** : une utilisatrice enchaîne compte → mission → cours → quiz → livrable →
-  feedback → progression → déblocage. **Premier test utilisateur de bout en bout
-  possible.**
+- **Inclus** : **authentification Supabase** (email/mot de passe) ; **diagnostic**
+  d'entrée ; tableau de bord minimal ; page de mission (`comprendre-le-modele`) ; cours
+  rendu ; quiz minimal (seuil 80 %, réessayable) ; **livrable texte** (brouillon +
+  soumission) ; **feedback minimal honnête** ; **validation d'une compétence**
+  (`understand_service_model`) ; **déblocage** des missions dont les prérequis sont
+  validés. **Persistance via Postgres sous RLS** ([ADR 0003](adr/0003-supabase-auth-data-t3.md)).
+- **Exclu** : vidéos hébergées, correction IA, paiement, administration riche, e-mail
+  transactionnel, upload de fichiers, Storage/Realtime, multitenant.
+- **Dépendances** : T2 ; [ADR 0003](adr/0003-supabase-auth-data-t3.md) (Supabase Auth +
+  base) ; [CONTENT-MODEL.md](CONTENT-MODEL.md).
+- **DoD** : une utilisatrice enchaîne compte → diagnostic → tableau de bord → mission →
+  cours → quiz → livrable → feedback → validation de compétence → déblocage. Build **sans
+  secret**, RLS active, aucune clé privilégiée dans l'application. **Connexion à un projet
+  Supabase distant à confirmer** avant premier test réel (voir
+  [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)).
 
 ## T4 — Alpha pédagogique
 
@@ -181,8 +188,8 @@ Laboratoire** et la distinction **preuve de compétence / résultat terrain** (v
 | Tranche | Résultat | Statut |
 |---------|----------|--------|
 | T1 | Fondations documentaires | Terminée |
-| T2 | Socle visuel + ADR techniques | Implémentée, en validation |
-| T3 | Première boucle participante complète | À venir |
+| T2 | Socle visuel + ADR techniques | Terminée |
+| T3 | Première boucle participante complète | Implémentée, en revue |
 | T4 | Alpha pédagogique (3-5 testeuses) | À venir |
 | T5 | Étapes 0 à 2 complètes | À venir |
 | T6 | Vidéos et livrables enrichis | À venir |

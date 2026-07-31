@@ -125,9 +125,29 @@ agréable** sur la plateforme ; cela **n'impose pas** de stocker du HTML brut.
 |--------|------------------------|
 | **Format affiché** | pages de cours **riches rendues en HTML**. |
 | **Format d'auteur (recommandé V1)** | **Markdown/MDX** ou **données structurées**, **versionnés dans Git**. |
-| **État participante** (progression, réponses, livrables) | **Supabase**. |
+| **État participante** (progression, réponses, livrables) | **Supabase** (acté [ADR 0003](adr/0003-supabase-auth-data-t3.md)). |
 | **Vidéos** | **Bunny Stream**. |
 | **Médias et fichiers de livrables** | **stockage privé** dédié. |
+
+### Implémentation T3 (première mission)
+
+La tranche T3 concrétise ce modèle sur **une** mission, `comprendre-le-modele` :
+
+- **Contenu versionné dans le dépôt** (modules TypeScript typés sous `lib/missions/`) —
+  pas de CMS ([ADR 0003](adr/0003-supabase-auth-data-t3.md)). Le cours, le quiz et les
+  **4 cas obligatoires** (panneaux solaires, centre esthétique, centre de formation,
+  salle de sport) y vivent.
+- **État participante** persisté dans Postgres sous **RLS** : diagnostic, progression,
+  tentatives de quiz, livrables, compétences validées.
+- **Graphe de compétences déclaratif** (`lib/domain/missions.ts`), non codé en dur de
+  façon linéaire : une mission se débloque quand ses **prérequis de compétences** sont
+  validés. La compétence validée en T3 est `understand_service_model` (méthode
+  `rule_based`). Deux missions suivantes (`explorer-les-niches`,
+  `organiser-son-plan-action`) la requièrent et restent au statut « bientôt disponible ».
+- **Quiz** : correction automatique, seuil 80 %, feedback par erreur, réessayable,
+  chaque tentative enregistrée. Les bonnes réponses ne sont **pas** envoyées au client.
+- **Feedback/validation** : honnête et minimal — vérifie la réussite du quiz et la
+  complétude du livrable, **sans** juger la viabilité commerciale (disclaimer affiché).
 
 Le contenu éditorial est ainsi **versionné dans le dépôt** (efficace avec Claude
 Code), tandis que l'état de la participante vit dans la base. Le choix de source de

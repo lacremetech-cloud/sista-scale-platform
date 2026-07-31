@@ -26,6 +26,13 @@
 - **D4 — Rôles des intervenants.** **Teysir** : scraping, constitution des listes, cold
   calling et suivi commercial. **Rachid** : setting, qualification conversationnelle et
   prise de rendez-vous. Voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md) (Étape 3).
+- **D5 — Authentification et base de données (T3) : Supabase Auth + Postgres sous RLS.**
+  Accès applicatif via clé **publiable** uniquement (aucune clé privilégiée dans
+  l'application), aucun accès anonyme aux données personnelles, build sans secret,
+  contenu **versionné dans le dépôt** (pas de CMS). Voir
+  [ADR 0003](adr/0003-supabase-auth-data-t3.md). **Reste à confirmer** : la connexion à
+  un **projet Supabase distant réel** (provisionnement, migration appliquée, variables
+  d'environnement en preview/production) — voir Q13 ci-dessous.
 
 > Le nom exact de la branche de travail est une contrainte ponctuelle d'environnement,
 > pas une décision produit : il ne figure plus dans les questions ouvertes.
@@ -56,6 +63,9 @@
 - **Options** : (a) texte + lien uniquement au début ; (b) texte + lien + fichiers ;
   (c) intégrations tierces (Google Drive, etc.).
 - **Recommandation provisoire** : (a) pour la première boucle, puis (b).
+- **État T3** : option **(a) retenue** — livrable **texte** uniquement (aucun upload de
+  fichier, pas de Storage). L'extension aux fichiers reste ouverte pour une tranche
+  ultérieure.
 - **Moment limite** : avant la tranche T3 (première boucle), voir [ROADMAP.md](ROADMAP.md).
 
 ## Q3 — Contrôle d'accès aux vidéos (Bunny Stream)
@@ -91,6 +101,9 @@
 - **Recommandation provisoire — V1** : (a) — **contenu versionné dans le repository**,
   probablement **MDX ou format structuré**, pour **lancer vite** et travailler
   efficacement avec Claude Code.
+- **État T3** : orientation **(a) confirmée** — le contenu de la première mission est
+  **versionné dans le dépôt** (modules TypeScript typés sous `lib/missions/`), sans CMS
+  ([ADR 0003](adr/0003-supabase-auth-data-t3.md)). MDX reste une évolution possible.
 - **Évolution ultérieure** : interface d'administration ou CMS **lorsque la structure
   éditoriale est stabilisée** et le besoin réel validé. **Ne pas construire un CMS
   complet avant le premier test utilisateur.**
@@ -168,3 +181,21 @@ de l'accompagnement collectif.
 - **Recommandation provisoire** : (a) — **modèle externe** en V1 pour lancer vite,
   intégration ultérieure si le besoin est avéré.
 - **Moment limite** : avant la tranche T9 (Rail commercial).
+
+## Q13 — Connexion à un projet Supabase distant réel
+
+- **Question** : quand et comment provisionner le **projet Supabase distant** (auth +
+  base), appliquer la migration T3 et renseigner les variables d'environnement en
+  preview/production ?
+- **Raison** : la tranche T3 acte Supabase ([ADR 0003](adr/0003-supabase-auth-data-t3.md))
+  et implémente la boucle contre cette base, mais **aucun projet distant n'a été créé**
+  dans le cadre de la livraison (pas d'autorisation de provisionnement, aucun secret
+  committé). Sans projet distant, la boucle est **vérifiée par tests unitaires et
+  doublures**, pas par une **intégration distante réelle**.
+- **Options** : (a) créer le projet Supabase et connecter la preview Vercel avant le
+  premier test utilisateur (T4) ; (b) différer et rester en vérification locale.
+- **Recommandation provisoire** : (a) — provisionner le projet, appliquer
+  `supabase/migrations/20260801000000_init_t3.sql`, renseigner
+  `NEXT_PUBLIC_SUPABASE_URL` et `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (jamais de clé de
+  service), **avant** l'alpha.
+- **Moment limite** : avant la tranche T4 (alpha pédagogique).
