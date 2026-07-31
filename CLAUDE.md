@@ -5,9 +5,12 @@ ou assistant IA — qui contribue au dépôt `sista-scale-platform`. Il prime su
 habitudes individuelles. En cas de doute, il faut relire ce fichier et les documents
 fondateurs avant d'agir.
 
-> Statut du dépôt à ce jour : **phase de fondation documentaire uniquement**.
-> Aucun code applicatif, aucune infrastructure et aucun secret ne doivent être
-> ajoutés tant que les fondations décrites dans `docs/` ne sont pas validées.
+> Statut du dépôt à ce jour : **fondations documentaires (T1) validées ; développement
+> par tranches verticales en cours** (voir [docs/ROADMAP.md](docs/ROADMAP.md)). La
+> tranche **T2 (socle applicatif)** est implémentée et en validation.
+> Le développement se fait tranche par tranche : chaque orientation d'infrastructure
+> (Supabase, Bunny, Stripe, IA, paiement) reste **non implémentée** tant qu'un ADR ne
+> l'a pas actée. Aucun secret n'est jamais committé.
 
 ## 1. Lire avant d'agir
 
@@ -58,7 +61,8 @@ fondateurs avant d'agir.
 
 - Ne jamais modifier une migration Supabase déjà appliquée. Toute évolution de
   schéma passe par une **nouvelle** migration.
-- Pendant la phase de fondation, aucune base de données n'est créée.
+- Aucune base de données n'est créée tant qu'un ADR n'a pas acté Supabase (non fait à
+  ce jour ; l'état de la participante n'est pas encore persisté).
 
 ## 6. Sécurité et secrets
 

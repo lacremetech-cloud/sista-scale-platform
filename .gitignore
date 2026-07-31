@@ -17,6 +17,10 @@ build/
 out/
 .turbo/
 coverage/
+*.tsbuildinfo
+
+# Déploiement
+.vercel/
 
 # Système / éditeurs
 .DS_Store
