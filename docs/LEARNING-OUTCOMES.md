@@ -70,15 +70,35 @@ réussite · niveau d'autonomie attendu**.
 - **Critère** : 50 entrées avec critères de qualification renseignés.
 - **Autonomie** : A2 → A3.
 
-### C1.4 — Prospecter et relancer
-- **Savoir-faire** : exécuter une séquence de prospection (messages, cold call,
-  setting, relances) et en suivre les statistiques.
-- **Preuve** : première séquence exécutée + tableau de suivi (envois, réponses,
-  rendez-vous).
-- **Critère** : séquence réellement lancée et mesurée, relances effectuées.
+### C1.4 — Prospecter par cold call
+- **Savoir-faire** : rechercher et qualifier des entreprises, préparer l'appel,
+  ouvrir, mener la découverte, traiter les objections, prendre le rendez-vous,
+  relancer et suivre dans le CRM.
+- **Preuve** : session de cold call exécutée + suivi CRM (appels, réponses, rendez-vous).
+- **Critère** : appels réellement passés et tracés, relances effectuées.
 - **Autonomie** : A2 → A3.
 
-### C1.5 — Vendre et signer
+### C1.5 — Prospecter par cold outreach écrit
+- **Savoir-faire** : choisir les canaux selon la niche (LinkedIn, email, Instagram,
+  autres canaux pertinents), rechercher le décideur, personnaliser, écrire le premier
+  message, mener la conversation, qualifier, relancer, passer au rendez-vous, suivre
+  dans le CRM.
+- **Preuve** : séquence écrite exécutée sur **un canal principal + un canal
+  complémentaire** + suivi CRM.
+- **Critère** : messages personnalisés (non génériques), relances effectuées, canaux
+  cohérents avec la niche.
+- **Autonomie** : A2 → A3.
+
+### C1.6 — Piloter sa prospection par des actions contrôlables
+- **Savoir-faire** : mesurer sa prospection par des indicateurs d'action (recherches,
+  messages, appels, relances), contextualiser silences et refus, diagnostiquer le type
+  de blocage (émotionnel, stratégique, technique, volume) et ajuster un message sans
+  changer toute la stratégie.
+- **Preuve** : tableau de suivi statistique + une décision d'ajustement documentée.
+- **Critère** : décision fondée sur un volume suffisant, pas sur quelques refus isolés.
+- **Autonomie** : A2 → A3.
+
+### C1.7 — Vendre et signer
 - **Savoir-faire** : mener un appel de découverte, présenter, traiter les objections,
   proposer, contractualiser, encaisser, onboarder.
 - **Preuve** : simulation validée puis premiers appels réels ; à terme, proposition

@@ -11,6 +11,25 @@ exclu · dépendances · définition de terminé (DoD)**.
 > précédée d'un ADR (voir [adr/](adr/README.md)). **Seule la tranche T1 est engagée à
 > ce jour.**
 
+> **Vocabulaire** : les tranches produit sont numérotées **T1…T14** ; elles sont
+> distinctes des **Étapes 0 à 8** de la progression pédagogique
+> ([CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)) et des **Parcours Local /
+> Infopreneur** (segments de marché).
+
+### Principes transverses (produit ↔ pédagogie commerciale)
+
+Quel que soit l'ordre des tranches, le produit doit soutenir ces principes (voir
+[PEDAGOGY.md](PEDAGOGY.md) et [LEARNING-OUTCOMES.md](LEARNING-OUTCOMES.md)) :
+
+- la participante **commence la prospection avant de maîtriser tout le delivery**
+  (double rail) ;
+- la prospection expose **deux moteurs** (cold call + cold outreach écrit) avec un
+  **canal principal + un canal complémentaire** choisis selon la niche ;
+- la prospection est **mesurée par des actions contrôlables** (CRM), silences et refus
+  contextualisés, relances intégrées ;
+- un **diagnostic de prospection** peut aider sans **créer de dépendance** à
+  l'assistant.
+
 ---
 
 ## T1 — Fondation documentaire ✅ (en cours / cette mission)
@@ -45,9 +64,9 @@ exclu · dépendances · définition de terminé (DoD)**.
 - **DoD** : parcours création de compte + connexion fonctionnel et sécurisé, aucun
   secret exposé.
 
-## T4 — Niveau 0 fonctionnel
+## T4 — Étape 0 fonctionnelle
 
-- **Objectif** : rendre jouable le niveau 0 (manifeste, diagnostic, tableau de bord).
+- **Objectif** : rendre jouable l'Étape 0 (manifeste, diagnostic, tableau de bord).
 - **Inclus** : manifeste, diagnostic initial, tableau de bord, objectif 30 jours.
 - **Exclu** : quiz, livrables, correction (arrivent ensuite).
 - **Dépendances** : T3 ; modèle de contenu ([CONTENT-MODEL.md](CONTENT-MODEL.md)).
@@ -128,9 +147,10 @@ exclu · dépendances · définition de terminé (DoD)**.
 ## T13 — Bêta
 
 - **Objectif** : ouvrir à un groupe restreint de participantes réelles.
-- **Inclus** : parcours niveaux 0-2 jouables, collecte de retours, corrections.
-- **Exclu** : niveaux 3-8 complets.
-- **Dépendances** : T4 à T10 (au minimum), contenus des niveaux 0-2.
+- **Inclus** : parcours Étapes 0 à 2 jouables (Parcours Local), collecte de retours,
+  corrections.
+- **Exclu** : Étapes 3 à 8 complètes, Parcours Infopreneur.
+- **Dépendances** : T4 à T10 (au minimum), contenus des Étapes 0 à 2.
 - **DoD** : un groupe bêta réalise le parcours 0-2 avec livrables validés.
 
 ## T14 — Lancement
@@ -151,7 +171,7 @@ exclu · dépendances · définition de terminé (DoD)**.
 | T1 | Fondation documentaire | En cours |
 | T2 | Socle applicatif | À venir |
 | T3 | Authentification | À venir |
-| T4 | Niveau 0 fonctionnel | À venir |
+| T4 | Étape 0 fonctionnelle | À venir |
 | T5 | Missions et progression | À venir |
 | T6 | Quiz | À venir |
 | T7 | Livrables | À venir |

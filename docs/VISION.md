@@ -60,9 +60,14 @@ suffit seul ; c'est leur assemblage qui constitue l'offre vendue au client.
 - Un système à **double rail** : la participante avance en parallèle sur le rail
   **commercial** (trouver et signer un client) et sur le rail **delivery** (savoir
   produire le système d'acquisition).
-- Cible du niveau 1 : entreprises **locales ou traditionnelles** (habitat, panneaux
-  solaires, salles de sport, esthétique, formation, santé, BTP, etc.).
-- Cible du niveau 2 (ultérieur) : **infopreneurs** et offres digitales plus avancées.
+- Cible du **Parcours Local** : entreprises **locales ou traditionnelles** (habitat,
+  panneaux solaires, salles de sport, esthétique, formation, santé, BTP, etc.).
+- Cible du **Parcours Infopreneur** (ultérieur) : **infopreneurs** et offres digitales
+  plus avancées.
+
+> **Vocabulaire** : « Parcours Local » et « Parcours Infopreneur » désignent des
+> segments de marché, à ne pas confondre avec les **Étapes 0 à 8** de la progression
+> pédagogique des 30 jours (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
 
 ## La philosophie
 
@@ -80,17 +85,31 @@ suffit seul ; c'est leur assemblage qui constitue l'offre vendue au client.
 - Un incubateur qui fait construire une agence de génération de leads réelle.
 - Un parcours combinant apprentissage, mise en action et livrables validés.
 - Une offre collective : programme, mises à jour, lives collectifs, communauté,
-  ressources, tutoriels et **corrections encadrées** pendant un an.
+  ressources, tutoriels et **corrections encadrées**, avec un **accès d'un an** au
+  programme, à ses mises à jour, aux ressources et aux lives collectifs.
 - Un environnement conçu pour développer l'autonomie de la participante.
+
+### Offre et tarification (envisagées)
+
+- **Offre collective — prix de lancement envisagé : 1 990 €.** Elle donne un **accès
+  d'un an** au programme, à ses mises à jour, aux ressources et aux lives collectifs,
+  avec corrections encadrées et communauté. Elle **n'inclut pas** d'accompagnement
+  individuel personnel de la fondatrice.
+- **Offre premium distincte — autour de 5 000 €** : pourra inclure un **accompagnement
+  individuel**. Elle est **hors du périmètre fonctionnel de la V1**.
+- Ces montants sont des **orientations commerciales** : l'intégration technique du
+  paiement et les modalités commerciales définitives feront l'objet d'une décision
+  ultérieure (voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) et [ROADMAP.md](ROADMAP.md)).
 
 ## Ce que Sista Scale **n'est pas**
 
 - Ce n'est pas une simple formation à consommer.
 - Ce n'est pas une juxtaposition de compétences séparées.
 - Ce n'est pas une encyclopédie du marketing digital.
-- Ce n'est pas un accompagnement individuel personnel de la fondatrice : cette offre
-  collective **n'inclut pas** de coaching individuel de la fondatrice. Une offre
-  premium distincte pourra le proposer.
+- Ce n'est pas un accompagnement individuel personnel de la fondatrice : l'offre
+  collective à **1 990 €** **n'inclut pas** de coaching individuel de la fondatrice.
+  Une offre premium distincte (autour de **5 000 €**) pourra le proposer, hors
+  périmètre de la V1.
 - Ce n'est pas une promesse de revenu garanti.
 
 ## Les limites de la promesse

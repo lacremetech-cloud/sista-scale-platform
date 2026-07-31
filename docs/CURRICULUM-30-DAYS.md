@@ -4,9 +4,25 @@
 > [LEARNING-OUTCOMES.md](LEARNING-OUTCOMES.md) · [CONTENT-MODEL.md](CONTENT-MODEL.md) ·
 > [PRODUCT-SPEC.md](PRODUCT-SPEC.md)
 
-Ce document décrit l'**architecture pédagogique V1** : niveaux 0 à 8, résultats,
+Ce document décrit l'**architecture pédagogique V1** : Étapes 0 à 8, résultats,
 missions, livrables, validations, blocages émotionnels prévisibles et ressources
 envisagées.
+
+## Vocabulaire (à respecter dans tous les documents)
+
+Pour éviter toute confusion, le vocabulaire suivant est **normatif** :
+
+- **Étapes 0 à 8** : la progression pédagogique des 30 jours (ce document). On dit
+  « Étape 0 », « Étape 1 », … « Étape 8 ». On **n'écrit jamais** « Niveau 0/1/2… »
+  pour la progression pédagogique.
+- **Parcours Local** : l'apprentissage initial de la génération de leads destinée aux
+  **entreprises locales ou traditionnelles** (habitat, panneaux solaires, salles de
+  sport, esthétique, formation, santé, BTP, etc.). C'est le périmètre de la V1.
+- **Parcours Infopreneur** : la **spécialisation avancée** (infopreneurs, offres
+  digitales), ultérieure.
+- **Niveaux de progression** : réservé à une éventuelle mécanique de **gamification**
+  (voir [PEDAGOGY.md](PEDAGOGY.md)). Ce terme ne désigne ni les Étapes, ni les
+  Parcours.
 
 ## Cadre de lecture
 
@@ -14,10 +30,13 @@ envisagées.
   une **direction pédagogique**, pas un emploi du temps rigide minute par minute, et
   ne crée **aucune promesse automatique de résultat financier**.
 - Le parcours fonctionne en **double rail** (commercial + delivery) : la participante
-  ne doit pas attendre de tout maîtriser en delivery avant de prospecter (voir
-  [PEDAGOGY.md](PEDAGOGY.md)).
-- Chaque niveau produit au moins un **livrable validé** qui débloque la suite.
-- Le **mindset** est transversal : les blocages émotionnels listés par niveau sont
+  ne doit pas attendre de tout maîtriser en delivery avant de prospecter. La
+  **prospection commence tôt** (voir [PEDAGOGY.md](PEDAGOGY.md)).
+- La prospection est pilotée par des **actions contrôlables** ; silences et refus sont
+  **normaux** et contextualisés statistiquement ; les **relances** font partie du
+  processus.
+- Chaque Étape produit au moins un **livrable validé** qui débloque la suite.
+- Le **mindset** est transversal : les blocages émotionnels listés par Étape sont
   traités **au moment où ils apparaissent**, pas seulement en introduction.
 
 ### Rythme indicatif
@@ -34,14 +53,14 @@ Ce rythme est une direction, pas une garantie.
 
 ### Portée de la V1 pédagogique initiale
 
-La première V1 pédagogique concernera **principalement les niveaux 0 à 2**, mais
-l'architecture (contenu et produit) doit pouvoir accueillir les niveaux 3 à 8 **sans
-refonte structurelle** (voir [ARCHITECTURE.md](ARCHITECTURE.md) et
-[CONTENT-MODEL.md](CONTENT-MODEL.md)).
+La première V1 pédagogique concernera **principalement les Étapes 0 à 2**, sur le
+**Parcours Local**, mais l'architecture (contenu et produit) doit pouvoir accueillir
+les Étapes 3 à 8 et le Parcours Infopreneur **sans refonte structurelle** (voir
+[ARCHITECTURE.md](ARCHITECTURE.md) et [CONTENT-MODEL.md](CONTENT-MODEL.md)).
 
 ---
 
-## Niveau 0 — Le point de départ
+## Étape 0 — Le point de départ
 
 **Résultat visé** : la participante comprend le modèle, s'installe dans le parcours et
 se fixe un objectif réaliste.
@@ -65,7 +84,7 @@ de l'IA, mind map du modèle Sista Scale.
 
 ---
 
-## Niveau 1 — Les fondations
+## Étape 1 — Les fondations
 
 **Résultat visé** : comprendre le métier d'agence de génération de leads et poser un
 espace de travail opérationnel.
@@ -86,19 +105,24 @@ sentiment « je ne suis pas assez pro ».
 **Ressources envisagées** : checklist outils, guide micro-entreprise (cadré, non
 juridique), modèle d'organisation personnelle.
 
-> Voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) : le périmètre administratif dépend du
-> pays de la participante ; il doit rester cadré et non un conseil juridique.
+> **Cadre administratif** : la V1 prend la **France** comme pays et cadre administratif
+> principal. Les contenus administratifs, juridiques et réglementaires doivent être
+> **datés, sourcés, révisables** et **séparés du cœur pédagogique** (pour préserver la
+> marque blanche) ; ils orientent vers les sources officielles et ne constituent pas un
+> conseil juridique (voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) et
+> [CONTENT-MODEL.md](CONTENT-MODEL.md)).
 
 ---
 
-## Niveau 2 — Ton marché et ton offre
+## Étape 2 — Ton marché et ton offre
 
 **Résultat visé** : choisir une niche et construire une offre vendable.
 
 **Missions (thèmes)** :
 - choix d'une niche ;
 - économie du marché ;
-- niveau 1 local et niveau 2 infopreneur ;
+- **Parcours Local** (entreprises locales) et **Parcours Infopreneur** (spécialisation
+  ultérieure) ;
 - résultat proposé ;
 - offre ;
 - tarification fixe, commission ou hybride ;
@@ -114,34 +138,72 @@ exemples chiffrés (salle de sport, coach, panneaux solaires).
 
 ---
 
-## Niveau 3 — Trouver et approcher des entreprises
+## Étape 3 — Trouver et approcher des entreprises
 
-**Résultat visé** : constituer une liste qualifiée et lancer la prospection.
+**Résultat visé** : constituer une liste qualifiée et lancer la prospection sur deux
+moteurs complémentaires : **cold call** et **cold outreach écrit**.
 
-**Missions (thèmes)** :
+### Recherche et qualification (commun aux deux moteurs)
 - Google Maps ;
 - annuaires ;
 - scraping (encadré) ;
 - ciblage ;
+- constitution des listes ;
 - CRM de prospection ;
-- messages ;
-- cold call ;
-- setting ;
-- relances ;
-- statistiques.
+- statistiques et suivi.
 
-**Intervenants prévus** : **Teysir** sur scraping, cold calling et suivi commercial ;
-**Rachid** sur le setting.
-**Livrable** : **50 prospects qualifiés + première séquence exécutée**.
-**Validation** : liste de 50 prospects qualifiés, séquence lancée et mesurée.
+### Moteur 1 — Cold call
+- recherche et qualification des entreprises ;
+- préparation de l'appel ;
+- ouverture ;
+- découverte ;
+- objections ;
+- prise de rendez-vous ;
+- relance ;
+- suivi CRM.
+
+### Moteur 2 — Cold outreach écrit
+- canaux : LinkedIn, email, Instagram, autres canaux pertinents selon la niche ;
+- recherche du décideur ;
+- personnalisation ;
+- premier message ;
+- conversation ;
+- qualification ;
+- relances ;
+- passage au rendez-vous ;
+- suivi CRM.
+
+### Choix des canaux selon la niche
+
+La participante **choisit un canal principal et un canal complémentaire** ; elle n'est
+**pas** forcée d'utiliser tous les canaux en même temps.
+
+| Niche (exemple) | Canaux recommandés |
+|-----------------|--------------------|
+| Salle de sport locale | téléphone, puis Instagram ou email |
+| Coach sport et nutrition | Instagram, email et éventuellement LinkedIn |
+| Entreprise de panneaux solaires | téléphone et LinkedIn |
+| Centre de formation | LinkedIn, email et téléphone |
+| Centre esthétique | téléphone et Instagram |
+
+**Intervenants prévus** :
+- **Teysir** : scraping, constitution des listes, cold calling et suivi commercial.
+- **Rachid** : setting, qualification conversationnelle et prise de rendez-vous.
+
+**Livrable** : **50 prospects qualifiés + première séquence exécutée** (sur le canal
+principal, avec relances).
+**Validation** : liste de 50 prospects qualifiés, séquence lancée et **mesurée** par
+des actions contrôlables.
 **Blocages émotionnels prévisibles** : peur de prospecter, peur du rejet, absence de
-réponse, comparaison.
-**Ressources envisagées** : modèles de messages, script de cold call, tableau de
-suivi statistique, tutoriels outils de scraping.
+réponse, comparaison. Un refus est une **donnée de volume**, pas un jugement.
+**Ressources envisagées** : modèles de messages par canal, script de cold call, trame
+de setting, tableau de suivi statistique, tutoriels outils de scraping, et le tutoriel
+avancé « Construire son copilote de prospection avec Claude Cowork » (voir la section
+dédiée en fin de document, espace Tutoriels / Aller plus loin, non bloquant).
 
 ---
 
-## Niveau 4 — Vendre et signer
+## Étape 4 — Vendre et signer
 
 **Résultat visé** : savoir mener un cycle de vente responsable jusqu'à la signature.
 
@@ -167,7 +229,7 @@ modèle de proposition, checklist onboarding client.
 
 ---
 
-## Niveau 5 — Comprendre le marché du client
+## Étape 5 — Comprendre le marché du client
 
 **Résultat visé** : produire une étude marketing exploitable pour le delivery.
 
@@ -192,7 +254,7 @@ d'angles, questionnaire de validation client.
 
 ---
 
-## Niveau 6 — Construire le système d'acquisition
+## Étape 6 — Construire le système d'acquisition
 
 **Résultat visé** : livrer un funnel fonctionnel testé de bout en bout.
 
@@ -218,7 +280,7 @@ Systeme.io et CRM, checklist de test bout en bout.
 
 ---
 
-## Niveau 7 — Créer et lancer les publicités
+## Étape 7 — Créer et lancer les publicités
 
 **Résultat visé** : préparer une campagne Meta Ads prête à lancer.
 
@@ -247,7 +309,7 @@ compte, panique face aux règles Meta.
 
 ---
 
-## Niveau 8 — Délivrer, suivre et améliorer
+## Étape 8 — Délivrer, suivre et améliorer
 
 **Résultat visé** : piloter la génération de leads et améliorer les résultats.
 
@@ -262,7 +324,7 @@ compte, panique face aux règles Meta.
 - amélioration ;
 - fidélisation ;
 - recommandation ;
-- transition vers les infopreneurs (niveau 2).
+- transition vers le **Parcours Infopreneur**.
 
 **Livrable final** : **système complet + plan de pilotage**.
 **Validation** : KPI suivis, un cycle d'amélioration documenté, point client tenu.
@@ -273,14 +335,49 @@ guide de fidélisation et de recommandation.
 
 ---
 
+## Tutoriel avancé — Construire son copilote de prospection avec Claude Cowork
+
+> **Espace** : Tutoriels / Aller plus loin. **Non bloquant** : il ne doit pas retarder
+> les premières actions commerciales. Titre provisoire.
+
+Ce tutoriel montre comment se construire un **copilote de prospection** avec Claude
+Cowork. Le copilote pourra :
+
+- travailler à partir des informations fournies par la participante ;
+- analyser une entreprise ou un décideur ;
+- suggérer un angle d'approche ;
+- générer plusieurs messages personnalisés ;
+- préparer des relances ;
+- proposer une réponse à une objection ;
+- recommander la prochaine action ;
+- aider à mettre à jour les données du CRM.
+
+**Principe obligatoire** : **« Claude prépare. La participante contrôle, adapte et
+envoie. »**
+
+**Limites explicites** :
+- On ne documente **pas** d'automatisation massive de messages (notamment LinkedIn).
+- L'usage d'un agent ou d'un navigateur ne dispense **jamais** de respecter :
+  - les conditions d'utilisation de la plateforme ;
+  - les limites de volume ;
+  - les règles de prospection ;
+  - le droit d'opposition ;
+  - la protection des données ;
+  - la pertinence professionnelle de la sollicitation.
+
+Voir la posture IA générale dans [PEDAGOGY.md](PEDAGOGY.md) et la fiche produit du
+tutoriel dans [PRODUCT-SPEC.md](PRODUCT-SPEC.md).
+
+---
+
 ## Vue d'ensemble des livrables
 
-| Niveau | Livrable clé |
-|--------|--------------|
+| Étape | Livrable clé |
+|-------|--------------|
 | 0 | Diagnostic de départ + objectif 30 jours |
 | 1 | Espace de travail + démarches administratives cadrées |
 | 2 | Fiche Marché + Offre |
-| 3 | 50 prospects qualifiés + première séquence |
+| 3 | 50 prospects qualifiés + première séquence (cold call / cold outreach) |
 | 4 | Simulation de vente validée + premiers appels réels |
 | 5 | Étude marketing complète |
 | 6 | Funnel fonctionnel testé |

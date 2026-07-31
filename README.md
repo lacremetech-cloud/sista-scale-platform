@@ -17,7 +17,7 @@ closing).
 - [docs/VISION.md](docs/VISION.md) — mission, positionnement, marque blanche
 - [docs/PEDAGOGY.md](docs/PEDAGOGY.md) — principes d'apprentissage
 - [docs/LEARNING-OUTCOMES.md](docs/LEARNING-OUTCOMES.md) — compétences observables
-- [docs/CURRICULUM-30-DAYS.md](docs/CURRICULUM-30-DAYS.md) — niveaux 0 à 8
+- [docs/CURRICULUM-30-DAYS.md](docs/CURRICULUM-30-DAYS.md) — Étapes 0 à 8
 - [docs/PRODUCT-SPEC.md](docs/PRODUCT-SPEC.md) — spécification produit V1
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — architecture proposée (non implémentée)
 - [docs/ROADMAP.md](docs/ROADMAP.md) — tranches verticales

@@ -45,20 +45,26 @@ Une mission est l'unité d'action. Champs :
 
 ## Modèle d'un **cours**
 
-Un cours regroupe et ordonne des missions au sein d'un niveau. Champs :
+Un cours regroupe et ordonne des missions au sein d'une **étape**. Champs :
 
 | Champ | Obligatoire | Description |
 |-------|:-----------:|-------------|
 | `titre` | ✅ | Titre du cours. |
-| `objectif` | ✅ | Résultat visé du cours (aligné sur le niveau). |
+| `objectif` | ✅ | Résultat visé du cours (aligné sur l'étape). |
 | `duree_indicative` | ✅ | Estimation globale indicative. |
-| `prerequis` | ⬜ | Cours/niveaux préalables. |
-| `niveau` | ✅ | Niveau 0 à 8 (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)). |
+| `prerequis` | ⬜ | Cours/étapes préalables. |
+| `etape` | ✅ | Étape 0 à 8 (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)). |
+| `parcours` | ⬜ | `local` / `infopreneur` (segment de marché ; défaut : `local` en V1). |
 | `missions` | ✅ | Missions ordonnées. |
-| `livrable_de_niveau` | ✅ | Livrable clé du niveau. |
+| `livrable_d_etape` | ✅ | Livrable clé de l'étape. |
 | `ressources` | ⬜ | Ressources transverses du cours. |
 | `version` | ✅ | Version éditoriale. |
 | `statut_editorial` | ✅ | `brouillon` / `en_revue` / `publie` / `archive`. |
+
+> **Vocabulaire** : `etape` désigne la progression pédagogique (Étapes 0 à 8) ;
+> `parcours` désigne le segment de marché (**Parcours Local** / **Parcours
+> Infopreneur**). Le terme « Niveaux de progression » est réservé à une éventuelle
+> gamification et n'apparaît pas dans le modèle de contenu.
 
 ## Bloc **soutien mindset** (structure)
 
@@ -107,7 +113,39 @@ sur l'auteur, utiliser `maxime_populaire` ou `reformulation`, ou ne pas l'inclur
 
 ## Séparation des espaces
 
-- **Parcours principal** : missions du chemin critique (niveaux 0 à 8).
+- **Parcours principal** : missions du chemin critique (Étapes 0 à 8).
 - **Tutoriels** : « comment faire » techniques, reliés via `tutoriels_associes`.
 - **Aller plus loin / Ressources** : approfondissements et modèles, reliés via
   `approfondissements` et `ressources`.
+
+## Sources des contenus éditoriaux
+
+Les contenus de Sista Scale pourront provenir :
+
+- de l'**expérience opérationnelle de la fondatrice** ;
+- des **anciens supports Sista Scale**, après **audit et actualisation** ;
+- de **cas réels anonymisés** ;
+- de **recherches de marché** ;
+- de **ressources officielles et de documentation primaire** ;
+- d'**interventions d'experts identifiés** (ex. Teysir, Rachid) ;
+- de **benchmarks de formations concurrentes**, **uniquement** pour comprendre les
+  standards du marché.
+
+**Règles strictes** :
+
+- **Aucun support concurrent** ne doit être copié, paraphrasé de trop près, ou
+  présenté comme un contenu original de Sista Scale.
+- Les citations respectent la typologie et l'interdiction d'invention/fausse
+  attribution (voir l'objet **citation** ci-dessus et [PEDAGOGY.md](PEDAGOGY.md)).
+
+### Contenus administratifs, juridiques et réglementaires
+
+Ces contenus (ex. création de micro-entreprise, cadre France en V1) suivent des
+règles supplémentaires :
+
+- ils sont **datés** (date de dernière vérification) et **sourcés** (source officielle) ;
+- ils sont **révisables** et versionnés indépendamment du cœur pédagogique ;
+- ils sont **séparés du cœur générique** afin de préserver la **marque blanche** et de
+  permettre une adaptation par pays ;
+- ils **orientent vers les sources officielles** et ne constituent pas un conseil
+  juridique (voir [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)).

@@ -28,11 +28,14 @@ relancer → obtenir des rendez-vous → vendre → signer.
 Meta Ads → connecter le CRM → suivre les leads → analyser et optimiser.
 
 **Règle clé** : la participante ne doit **pas** attendre de maîtriser tout le delivery
-avant de commencer la prospection. Les deux rails progressent ensemble.
+avant de commencer la prospection. Les deux rails progressent ensemble : la
+prospection commence **tôt**, dès que l'offre et la première liste existent, sans
+attendre le funnel, les publicités ni le reste du delivery.
 
 ## 3. Progression
 
-- Le parcours est **progressif** : chaque niveau prépare le suivant.
+- Le parcours est **progressif** : chaque **étape** prépare la suivante (les Étapes 0
+  à 8, voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
 - Une mission ne se débloque qu'après validation de ce qui la précède, sauf pour les
   contenus optionnels (tutoriels, approfondissements).
 - La progression est **visible** : la participante voit toujours où elle en est et ce
@@ -119,11 +122,14 @@ La multimodalité sert la compréhension ; elle n'est pas décorative.
 ## 9. Gamification sobre
 
 - La gamification soutient la motivation sans infantiliser : progression visible,
-  déblocage de la mission suivante, jalons de niveau, célébration des livrables.
+  déblocage de la mission suivante, jalons d'étape, célébration des livrables.
 - Elle reste **sobre** : pas de surenchère de badges, pas de mécanique addictive, pas
   de compétition anxiogène entre participantes.
 - La vraie récompense reste le **résultat réel** (prospects qualifiés, rendez-vous,
   client signé, campagne lancée).
+- Si des **Niveaux de progression** (mécanique de gamification) sont un jour
+  introduits, ce terme leur est **réservé** ; il ne désigne jamais les Étapes 0 à 8 ni
+  les segments Parcours Local / Parcours Infopreneur.
 
 ## 10. Reprise après interruption
 
@@ -136,7 +142,7 @@ La multimodalité sert la compréhension ; elle n'est pas décorative.
 
 ## 11. Parcours principal, tutoriels et approfondissements
 
-Trois niveaux de contenu, clairement séparés :
+Trois espaces de contenu, clairement séparés :
 
 - **Parcours principal** : uniquement ce qui est nécessaire pour agir et obtenir un
   premier résultat. C'est le chemin critique.
@@ -169,3 +175,36 @@ Chaque mission indique quel(s) mode(s) de correction s'appliquent à son livrabl
   vérifier, ajuster et valider avec le client.
 - Tout usage de l'IA est **encadré** dans le parcours (cadre d'usage, limites, points
   de vigilance).
+- Principe directeur pour tout copilote IA de prospection :
+  **« Claude prépare. La participante contrôle, adapte et envoie. »** (voir le tutoriel
+  avancé décrit dans [PRODUCT-SPEC.md](PRODUCT-SPEC.md)).
+- L'IA ne doit pas créer de **dépendance** : elle assiste la décision, elle ne la
+  remplace pas ; la participante doit rester capable d'agir sans elle.
+
+## 14. Pédagogie de la prospection
+
+La prospection est le premier moment de vérité ; elle est traitée comme une
+compétence qui s'entraîne, pas comme un talent inné.
+
+- **Commencer tôt** : la participante commence la prospection **avant** de maîtriser
+  l'intégralité du delivery (voir §2, double rail).
+- **Mesurer par des actions contrôlables** : on pilote ce qui dépend d'elle (nombre
+  d'entreprises recherchées, de messages envoyés, d'appels passés, de relances), pas
+  seulement les résultats qu'elle ne contrôle pas.
+- **Contextualiser statistiquement** les silences et les refus : ils sont normaux et
+  attendus ; un refus n'est pas un jugement de valeur, c'est une donnée du volume.
+- **Les relances font partie du processus normal** : ne pas relancer, c'est laisser
+  des opportunités ; relancer n'est pas « harceler ».
+- **Diagnostiquer le type de blocage** avant de réagir : le système aide à distinguer
+  un blocage **émotionnel**, **stratégique**, **technique** ou de **volume**, car la
+  réponse diffère selon le cas.
+- **Améliorer un message sans tout changer** : après quelques refus, on ajuste un
+  élément (accroche, canal, ciblage) au lieu de changer toute la stratégie. On ne
+  conclut pas sur un échantillon trop petit.
+- **Choisir ses canaux selon la niche** : la participante choisit **un canal
+  principal et un canal complémentaire**, elle n'est jamais forcée d'utiliser tous les
+  canaux en même temps (cold call et cold outreach écrit, voir
+  [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
+- **Diagnostic de prospection sans dépendance** : la plateforme pourra proposer un
+  diagnostic de prospection (où ça bloque, quoi ajuster), mais il doit renforcer
+  l'autonomie et **ne pas créer de dépendance** à l'assistant.

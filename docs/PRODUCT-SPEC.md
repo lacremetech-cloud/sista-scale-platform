@@ -14,12 +14,17 @@ pendant la phase de fondation.
   progresse.
 - **Administrateur / Équipe pédagogique** : gère le contenu, corrige les livrables
   (correction encadrée collective), anime lives et communauté.
-- **Intervenant** (ex. Teysir, Rachid) : contribue à des contenus spécialisés
-  (scraping, cold call, setting), dans le cadre des rôles ci-dessus.
+- **Intervenant** : contribue à des contenus spécialisés, dans le cadre des rôles
+  ci-dessus.
+  - **Teysir** : scraping, constitution des listes, cold calling et suivi commercial.
+  - **Rachid** : setting, qualification conversationnelle et prise de rendez-vous.
 - **Assistant pédagogique IA** : copilote intégré, jamais un rôle décisionnaire.
 
-> La V1 ne prévoit **pas** d'accompagnement individuel personnel de la fondatrice
-> (offre premium distincte).
+> La V1 ne prévoit **pas** d'accompagnement individuel personnel de la fondatrice.
+> L'offre collective est proposée au **prix de lancement envisagé de 1 990 €** (accès
+> d'un an au programme, mises à jour, ressources, lives collectifs). Une offre premium
+> distincte (autour de **5 000 €**) pourra inclure un accompagnement individuel, **hors
+> périmètre de la V1** (voir [VISION.md](VISION.md) et [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)).
 
 ## 2. Parcours participante (vertical slice cible)
 
@@ -107,11 +112,12 @@ Le mode applicable est défini par mission.
 
 ## 8. Progression
 
-- La progression est **visible** en permanence (tableau de bord, avancement par niveau
-  et par mission).
+- La progression est **visible** en permanence (tableau de bord, avancement par
+  **étape** — Étapes 0 à 8 — et par mission).
 - La reprise après interruption ramène la participante à la **prochaine action**.
 - Gamification **sobre** : jalons, déblocages, célébration des livrables ; pas de
-  mécanique addictive.
+  mécanique addictive. Le terme **« Niveaux de progression »** est réservé à cette
+  éventuelle gamification, jamais aux Étapes ni aux Parcours (Local / Infopreneur).
 
 ## 9. Déblocage
 
@@ -134,6 +140,20 @@ Le mode applicable est défini par mission.
 - Déclenché aux moments sensibles (première prospection, rejet, avant un appel de
   vente, avant de lancer une campagne, retour après absence).
 
+## 11 bis. Prospection multicanale
+
+- Le parcours commercial expose **deux moteurs complémentaires** : **cold call** et
+  **cold outreach écrit** (LinkedIn, email, Instagram, autres canaux selon la niche),
+  voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md).
+- La participante choisit **un canal principal et un canal complémentaire** ; le
+  produit ne l'oblige jamais à activer tous les canaux en même temps.
+- Le suivi se fait par un **CRM de prospection** et des **actions contrôlables**
+  (recherches, messages, appels, relances) plutôt que par les seuls résultats.
+- Un **diagnostic de prospection** pourra aider à situer le blocage (émotionnel,
+  stratégique, technique, volume) et à ajuster un message sans changer toute la
+  stratégie ; il doit **renforcer l'autonomie** et **ne pas créer de dépendance** à
+  l'assistant (voir [PEDAGOGY.md](PEDAGOGY.md)).
+
 ## 12. Bouton « Je suis bloquée »
 
 - Présent dans le contexte d'une mission.
@@ -146,6 +166,20 @@ Le mode applicable est défini par mission.
 
 - « Comment faire » techniques et outils (scraping, Systeme.io, Business Manager,
   pixel, etc.), consultables au besoin, hors parcours principal.
+- Tutoriel avancé prévu : **« Construire son copilote de prospection avec Claude
+  Cowork »** (titre provisoire), dans **Tutoriels / Aller plus loin**. Le copilote
+  analyse une entreprise ou un décideur, suggère un angle, génère des messages
+  personnalisés, prépare des relances, propose des réponses aux objections, recommande
+  la prochaine action et aide à mettre à jour le CRM.
+  - Principe obligatoire : **« Claude prépare. La participante contrôle, adapte et
+    envoie. »**
+  - **Pas** d'automatisation massive de messages (notamment LinkedIn). L'usage d'un
+    agent/navigateur ne dispense jamais de respecter les conditions d'utilisation des
+    plateformes, les limites de volume, les règles de prospection, le droit
+    d'opposition, la protection des données et la pertinence professionnelle de la
+    sollicitation.
+  - **Non bloquant** : il ne doit pas retarder les premières actions commerciales
+    (voir [CURRICULUM-30-DAYS.md](CURRICULUM-30-DAYS.md)).
 
 ## 14. Espace Ressources
 
@@ -165,13 +199,14 @@ Le mode applicable est défini par mission.
 - Pas d'accompagnement individuel personnel de la fondatrice.
 - Pas de paiement en ligne dans la première tranche applicative (voir
   [ROADMAP.md](ROADMAP.md), le paiement est une tranche ultérieure).
-- La V1 pédagogique initiale couvre **principalement les niveaux 0 à 2**.
+- La V1 pédagogique initiale couvre **principalement les Étapes 0 à 2**, sur le
+  **Parcours Local**.
 
 ## 17. Critères d'acceptation de la première tranche verticale
 
 La première tranche verticale (une fois le développement autorisé) est acceptée si une
-participante peut, sur au moins **une mission réelle du niveau 0-2**, enchaîner
-**toutes** les étapes du parcours de la §2 :
+participante peut, sur au moins **une mission réelle des Étapes 0 à 2**, enchaîner
+**toutes** les phases du parcours de la §2 :
 
 - créer un compte et se connecter (authentification fonctionnelle) ;
 - découvrir le manifeste ;
