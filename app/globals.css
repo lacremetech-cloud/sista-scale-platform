@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Design tokens Sista Scale V1 — source de vérité.
+  Palette officielle : docs/PRODUCT-SPEC.md §16 bis.
+  Exposés en canaux RGB pour permettre les modificateurs d'opacité Tailwind.
+*/
+:root {
+  --ss-black-rgb: 7 4 13;
+  --ss-plum-rgb: 26 14 43;
+  --ss-mauve-rgb: 184 110 232;
+  --ss-mauve-bright-rgb: 216 155 245;
+  --ss-mauve-soft-rgb: 227 196 242;
+  --ss-mint-rgb: 134 239 172;
+  --ss-ink-rgb: 255 255 255;
+  --ss-muted-rgb: 154 134 176;
+  --ss-muted-2-rgb: 110 93 133;
+
+  /* Halo officiel (mauve à 45%) — pour les ombres et dégradés décoratifs. */
+  --ss-mauve-glow: rgb(184 110 232 / 0.45);
+
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ss-black font-inter text-ss-ink antialiased;
+  }
+
+  /* Focus visible cohérent et accessible (navigation clavier). */
+  :focus-visible {
+    outline: 2px solid rgb(var(--ss-mauve-bright-rgb));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: rgb(var(--ss-mauve-rgb) / 0.35);
+    color: rgb(var(--ss-ink-rgb));
+  }
+}
+
+/*
+  Respect de prefers-reduced-motion : on neutralise animations et transitions
+  pour ne jamais entraver la lecture ni provoquer d'inconfort.
+*/
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

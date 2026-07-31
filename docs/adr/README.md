@@ -35,6 +35,7 @@ authentification, sécurité, IA, paiement, etc. (voir [CLAUDE.md](../../CLAUDE.
 | N° | Titre | Statut |
 |----|-------|--------|
 | [0001](0001-documentation-before-development.md) | Documenter et valider les fondations avant le développement | Accepté |
+| [0002](0002-socle-applicatif-t2.md) | Socle applicatif T2 : Next.js, TypeScript strict, Tailwind, tests et CI | Accepté |
 
 > Les orientations d'architecture marquées 🟡 dans [ARCHITECTURE.md](../ARCHITECTURE.md)
 > (Next.js, Supabase, Vercel, Bunny, Resend, Discord, Stripe, IA) devront chacune
