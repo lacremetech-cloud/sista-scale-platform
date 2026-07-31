@@ -242,6 +242,44 @@ confondus avec les **preuves de compétence** : les afficher séparément.
 - La V1 pédagogique initiale couvre **principalement les Étapes 0 à 2**, sur le
   **Parcours Local**.
 
+## 16 bis. Identité visuelle V1 (palette et typographie officielles)
+
+> **Référence de spécification, non implémentée ici.** Ces valeurs sont la palette et
+> la typographie **officielles** de Sista Scale V1. Elles doivent être **centralisées
+> dans les design tokens** au moment de l'implémentation (tranche **T2**, voir
+> [ROADMAP.md](ROADMAP.md) et la section marque blanche de
+> [ARCHITECTURE.md](ARCHITECTURE.md)). Aucun code n'est créé pendant la phase de
+> fondation.
+
+**Règles** :
+
+- **Ne pas inventer** de nouvelle palette : réutiliser les codes officiels ci-dessous.
+- Des **variations d'opacité** sont autorisées.
+- **Aucune nouvelle couleur structurante** ne doit être ajoutée sans justification.
+
+### Typographie officielle
+
+| Police | Graisses | Usage |
+|--------|----------|-------|
+| **Sora** | 400, 600, 700, 800, 900 | titres, boutons, badges |
+| **Inter** | 400, 500, 600 | textes courants |
+| **Caveat** | 500, 600 | annotations manuscrites ponctuelles (ex. « c'est offert 🎁 ») |
+
+### Palette officielle (design tokens)
+
+| Token | Valeur |
+|-------|--------|
+| `--ss-black` | `#07040D` |
+| `--ss-plum` | `#1A0E2B` |
+| `--ss-mauve` | `#B86EE8` |
+| `--ss-mauve-bright` | `#D89BF5` |
+| `--ss-mauve-soft` | `#E3C4F2` |
+| `--ss-mauve-glow` | `rgba(184, 110, 232, 0.45)` |
+| `--ss-mint` | `#86EFAC` |
+| `--ss-ink` | `#FFFFFF` |
+| `--ss-muted` | `#9A86B0` |
+| `--ss-muted-2` | `#6E5D85` |
+
 ## 17. Critères d'acceptation de la première tranche verticale
 
 La première tranche verticale (une fois le développement autorisé, **tranche T3** de la
