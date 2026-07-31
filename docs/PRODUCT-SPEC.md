@@ -280,6 +280,59 @@ confondus avec les **preuves de compétence** : les afficher séparément.
 | `--ss-muted` | `#9A86B0` |
 | `--ss-muted-2` | `#6E5D85` |
 
+### Référence visuelle
+
+La direction artistique s'appuie sur la **référence visuelle officielle** fournie par la
+fondatrice (page opt-in `optin_sio_responsive.html`). Elle sert de **source
+d'inspiration**, **pas** de base technique à copier (voir [ARCHITECTURE.md](ARCHITECTURE.md)).
+
+### Rôles des couleurs (règles d'usage)
+
+- **Mauve** (`--ss-mauve` / `--ss-mauve-bright`) : **actions principales**, éléments
+  **actifs**, **moments de marque** (CTA, accents de titre, halos).
+- **Vert menthe** (`--ss-mint`) : réservé **principalement** aux **validations**, au
+  **progrès** et aux **états positifs** (compétence validée, mission débloquée).
+- **Noir / prune** (`--ss-black` / `--ss-plum`) : fonds.
+- **Ink** : texte principal ; **muted / muted-2** : textes **secondaires** uniquement.
+
+### Effets de marque (à reproduire via les design tokens)
+
+- **Halos mauves** sur fond noir/prune : dégradés radiaux à **faible opacité**,
+  animation lente de « respiration ». **Plus discrets** (voire statiques) dans les
+  **espaces de travail** et **derrière les cours longs**.
+- **Badges arrondis** (pilule) : bordure et fond **translucides** (`rgba` mauve),
+  petite pastille mint.
+- **CTA en dégradé** mauve, forme pilule, ombre douce, micro-interaction au survol.
+- **Bordures translucides** (`rgba` mauve, opacité 0.12–0.5) pour cartes, séparateurs,
+  modales.
+- **Hiérarchie typographique** : badge → titre (mot d'accent en mauve-bright) →
+  sous-titre → contenu → note manuscrite (Caveat) ponctuelle.
+
+### Adaptation à une plateforme pédagogique
+
+- **Lisibilité prioritaire** pour les cours longs : corps en **ink**, contraste
+  suffisant, `muted` réservé au secondaire (vérifier le **contraste WCAG AA**, voir
+  [ARCHITECTURE.md](ARCHITECTURE.md)).
+- **Cartes de missions** structurées (bordures translucides, coins arrondis), lisibles
+  et scannables.
+- **Navigation très claire** ; les deux rails (commercial / delivery) restent visibles
+  (voir §8).
+- **Animations sobres** qui **n'entravent jamais l'apprentissage** ; respect de
+  `prefers-reduced-motion`.
+- **Aucun effet décoratif** s'il **nuit à la compréhension**.
+
+### À ne pas réutiliser depuis la référence
+
+La référence est une page opt-in Systeme.io. Sont **exclus** de la plateforme :
+
+- le **script** et le **formulaire Systeme.io** ;
+- la **popup opt-in** ;
+- les **URLs juridiques** de la page ;
+- les **hacks CSS propres à Systeme.io** (ex. marges négatives, structure no-scroll) ;
+- le **logo encodé en base64** ;
+- la **structure no-scroll** de landing page ;
+- les **textes commerciaux** sans validation.
+
 ## 17. Critères d'acceptation de la première tranche verticale
 
 La première tranche verticale (une fois le développement autorisé, **tranche T3** de la

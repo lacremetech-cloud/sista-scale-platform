@@ -155,6 +155,28 @@ La compatibilité marque blanche est **préparée**, pas **construite** en V1.
   de marque » ;
 - le cœur générique n'emploie pas de langage religieux (voir [VISION.md](VISION.md)).
 
+### Direction artistique et design tokens 🟡
+
+- La **palette et la typographie officielles** (Sora / Inter / Caveat, tokens
+  `--ss-*`) sont définies dans [PRODUCT-SPEC.md](PRODUCT-SPEC.md) (§16 bis) et doivent
+  être **centralisées dans les design tokens** ; c'est la **seule** source de vérité.
+  Aucune nouvelle couleur structurante sans justification ; variations d'opacité
+  autorisées.
+- **Source d'inspiration** : la référence visuelle officielle (page opt-in
+  `optin_sio_responsive.html`) est une **référence de design, pas une base technique à
+  copier**. Ne **jamais** réutiliser : script/formulaire Systeme.io, popup opt-in, URLs
+  juridiques de la page, hacks CSS propres à Systeme.io, logo en base64, structure
+  no-scroll de landing, textes commerciaux non validés.
+- **Effets** (halos mauves, badges pilule, CTA dégradé, bordures translucides)
+  implémentés comme **utilitaires thématisables**, **plus discrets** dans les espaces de
+  travail (voir [PRODUCT-SPEC.md](PRODUCT-SPEC.md)).
+- **Accessibilité (contrainte forte)** : **contraste WCAG AA** pour le texte
+  (attention aux tons `muted` / `muted-2` sur fond sombre, réservés au secondaire) ;
+  navigation clavier et ARIA ; **respect de `prefers-reduced-motion`** pour toutes les
+  animations ; aucun effet décoratif qui nuit à la lisibilité des cours longs.
+- Ces éléments sont une **spécification** : rien n'est implémenté pendant la phase de
+  fondation (mise en œuvre en tranche **T2**, voir [ROADMAP.md](ROADMAP.md)).
+
 **Explicitement hors V1** :
 - **pas de multitenancy complet** ;
 - **pas de portail multi-marques** ;
