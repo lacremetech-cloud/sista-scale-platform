@@ -21,7 +21,7 @@ export function Section({
     <Tag
       id={id}
       aria-labelledby={labelledBy}
-      className={cn("relative z-10 px-5 py-16 sm:px-8 sm:py-24", className)}
+      className={cn("relative z-10 px-5 py-section sm:px-8", className)}
     >
       <div className="mx-auto w-full max-w-6xl">{children}</div>
     </Tag>

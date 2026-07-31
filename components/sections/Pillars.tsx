@@ -41,11 +41,6 @@ export function Pillars() {
           </li>
         ))}
       </ol>
-
-      <p className="mt-8 text-center font-inter text-sm text-ss-muted-2">
-        Comprendre le marché → rédiger → construire le tunnel → lancer les publicités →
-        faire entrer les leads dans un CRM → suivre → mesurer → améliorer.
-      </p>
     </Section>
   );
 }

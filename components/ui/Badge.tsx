@@ -12,7 +12,7 @@ export function Badge({ children, className, withDot = true }: BadgeProps) {
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-2 rounded-full border border-ss-mauve/40 bg-ss-mauve/5 px-4 py-2",
+        "inline-flex items-center gap-2 rounded-pill border border-ss-mauve/40 bg-ss-mauve/5 px-4 py-2",
         "font-sora text-xs font-bold uppercase tracking-[0.16em] text-ss-mauve",
         className,
       )}

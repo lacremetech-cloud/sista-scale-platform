@@ -1,6 +1,7 @@
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Halo } from "@/components/ui/Halo";
+import { brand } from "@/lib/brand";
 
 /** Hero d'entrée : promesse de marque, sans langage religieux ni promesse de revenu. */
 export function Hero() {
@@ -16,9 +17,7 @@ export function Hero() {
       />
 
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center text-center">
-        <Badge className="motion-safe:animate-ss-rise">
-          L&apos;incubateur des femmes ambitieuses
-        </Badge>
+        <Badge className="motion-safe:animate-ss-rise">{brand.tagline}</Badge>
 
         <h1
           id="hero-title"

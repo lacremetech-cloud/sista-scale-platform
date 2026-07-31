@@ -32,6 +32,20 @@ const config: Config = {
         inter: ["var(--font-inter)", "system-ui", "sans-serif"],
         caveat: ["var(--font-caveat)", "cursive"],
       },
+      // Tokens sémantiques dérivés des variables de globals.css.
+      borderRadius: {
+        pill: "var(--ss-radius-pill)",
+        card: "var(--ss-radius-card)",
+        modal: "var(--ss-radius-modal)",
+      },
+      boxShadow: {
+        cta: "var(--ss-shadow-cta)",
+        "cta-hover": "var(--ss-shadow-cta-hover)",
+        card: "var(--ss-shadow-card)",
+      },
+      spacing: {
+        section: "var(--ss-section-y)",
+      },
       keyframes: {
         "ss-rise": {
           from: { opacity: "0", transform: "translateY(18px)" },

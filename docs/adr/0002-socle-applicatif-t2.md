@@ -15,20 +15,32 @@ d'ADR dédiés le moment venu.
 
 ## Décision
 
-Pour le socle applicatif V1 :
+Pour le socle applicatif V1 (versions réellement retenues) :
 
-- **Next.js (App Router)** comme framework — rendu serveur, routage, `next/font`.
+- **Next.js 16 (App Router)** — **version Active LTS** ; rendu serveur, routage,
+  `next/font`. Next 16 supprime `next lint` : le lint passe par la **configuration
+  ESLint plate** (`eslint.config.mjs`) et `eslint .`.
+- **React 19 / React DOM 19**.
+- **ESLint 9** avec `eslint-config-next` (config plate).
 - **TypeScript strict** (`strict: true`, plus `noUnusedLocals` / `noUnusedParameters`).
-- **Tailwind CSS** pour le style, avec les **design tokens officiels** `--ss-*`
-  centralisés (voir [PRODUCT-SPEC.md](../PRODUCT-SPEC.md) §16 bis) exposés en canaux
-  RGB pour permettre les modificateurs d'opacité.
-- **`next/font`** pour **Sora**, **Inter** et **Caveat** (auto-hébergement, pas de
-  requête tierce à l'exécution).
+- **Tailwind CSS 3.4** (dernier correctif) — **maintien temporaire de la v3** pour la
+  stabilité de T2. La migration vers Tailwind 4 est **explicitement reportée** (elle
+  changerait la configuration et le pipeline PostCSS) ; elle fera l'objet d'une décision
+  ultérieure.
+- **Design tokens officiels** `--ss-*` centralisés dans `app/globals.css` (valeurs
+  canoniques + canaux RGB dérivés pour l'opacité), consommés par Tailwind (voir
+  [PRODUCT-SPEC.md](../PRODUCT-SPEC.md) §16 bis).
+- **`next/font`** pour **Sora**, **Inter** et **Caveat** (auto-hébergement). Sora est
+  chargé **jusqu'à 800** (l'axe Google Sora plafonne à 800 ; pas de graisse 900
+  synthétique).
 - **Vitest + Testing Library + jsdom** pour les tests de composants et de page.
-- **ESLint** (`eslint-config-next`) pour le lint.
 - **GitHub Actions** pour la CI : `lint → typecheck → test → build`.
+- **`engines.node = 22.x`** + `.nvmrc` (Node 22).
+- **Sécurité des dépendances** : `overrides` npm pour `postcss` (≥ 8.5.18) et `sharp`
+  (≥ 0.35.0) afin de purger les vulnérabilités HIGH transitives ; `npm audit --omit=dev`
+  ne remonte aucune vulnérabilité HIGH/CRITICAL.
 - **Vercel** comme cible de déploiement (preview par branche), lorsque l'accès est
-  configuré.
+  configuré (**preview encore à connecter**).
 
 **Contraintes respectées** : accessibilité (contraste WCAG AA, navigation clavier,
 ARIA, `prefers-reduced-motion`), responsive mobile d'abord, aucun secret, aucune

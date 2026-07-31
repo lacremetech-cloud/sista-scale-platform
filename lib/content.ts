@@ -62,7 +62,50 @@ export const methodSteps: MethodStep[] = [
     id: "produire",
     label: "Produire",
     description:
-      "Tu déposes un livrable concret, tu reçois un retour, tu valides la compétence et tu débloques la suite.",
+      "Tu déposes un livrable concret, tu reçois un retour, tu valides la compétence et tu débloques les prochaines missions accessibles selon tes compétences.",
+  },
+];
+
+export type RailStep = {
+  label: string;
+  /** true = résultat / validation (affiché en menthe), sinon action (mauve). */
+  result?: boolean;
+};
+
+export type Rail = {
+  id: string;
+  title: string;
+  steps: RailStep[];
+};
+
+/**
+ * Les deux rails deviennent parallèles après les fondations (Étapes 0-2) :
+ * on n'attend pas de tout maîtriser en delivery pour prospecter.
+ */
+export const rails: Rail[] = [
+  {
+    id: "commercial",
+    title: "Rail commercial",
+    steps: [
+      { label: "Niche & offre" },
+      { label: "Liste qualifiée" },
+      { label: "Appels & messages" },
+      { label: "Relances" },
+      { label: "Rendez-vous" },
+      { label: "Vente", result: true },
+    ],
+  },
+  {
+    id: "delivery",
+    title: "Rail delivery",
+    steps: [
+      { label: "Étude marketing" },
+      { label: "Copywriting" },
+      { label: "Funnel" },
+      { label: "Meta Ads" },
+      { label: "CRM" },
+      { label: "Suivi & optimisation", result: true },
+    ],
   },
 ];
 

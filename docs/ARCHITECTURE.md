@@ -1,41 +1,42 @@
-# ARCHITECTURE — Proposition (non implémentée)
+# ARCHITECTURE — Socle frontend acté, back-end à venir
 
-> Document fondateur. **Aucune infrastructure n'est configurée pendant la phase de
-> fondation** (ni Supabase, ni Vercel, ni Bunny, ni Stripe, aucune base de données).
-> Ce document décrit une architecture **proposée**. Voir aussi :
-> [PRODUCT-SPEC.md](PRODUCT-SPEC.md) · [ROADMAP.md](ROADMAP.md) ·
+> Document fondateur. Le **socle frontend (T2)** est **implémenté** (Next.js,
+> TypeScript strict, Tailwind, design tokens, tests, CI) ; le **back-end** (auth, base,
+> stockage, vidéo, emails, paiement, IA) **n'est pas encore intégré** et reste une
+> orientation. Voir aussi : [PRODUCT-SPEC.md](PRODUCT-SPEC.md) · [ROADMAP.md](ROADMAP.md) ·
 > [adr/README.md](adr/README.md) · [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)
 
 ## Statut des décisions
 
 Ce document distingue clairement :
 
-- ✅ **Décision actée** : validée, engage la suite (peu nombreuses à ce stade).
+- ✅ **Actée et implémentée** : présente dans le code (tranche T2).
 - 🟡 **Orientation à valider** : proposée, à confirmer par un ADR avant implémentation.
 
-À ce stade, la stack complète est une **orientation** : les choix définitifs devront
-être **argumentés dans un ADR** ([adr/](adr/README.md)) avant leur implémentation.
+## Décisions actées et implémentées (T2)
 
-## Décisions actées à ce jour
-
-- ✅ **Documentation avant développement** : les fondations pédagogiques et produit
-  sont créées et validées avant tout code (voir
+- ✅ **Documentation avant développement** : fondations validées (voir
   [ADR 0001](adr/0001-documentation-before-development.md)).
-- ✅ **Aucune infrastructure ni secret** committé pendant la fondation.
-- ✅ **TypeScript strict** exigé lorsque le code démarrera (voir [CLAUDE.md](../CLAUDE.md)).
-- ✅ **Compatibilité marque blanche** : l'identité de marque (thème, textes, certains
-  contenus) doit être paramétrable sans refonte structurelle.
+- ✅ **Frontend Next.js (App Router) + TypeScript strict + Tailwind CSS** — implémenté
+  (voir [ADR 0002](adr/0002-socle-applicatif-t2.md)).
+- ✅ **Design tokens officiels `--ss-*`** centralisés (`app/globals.css` → Tailwind).
+- ✅ **Tests (Vitest) et CI (GitHub Actions : lint → typecheck → test → build)** — en place.
+- ✅ **Accessibilité de base** (contraste WCAG AA, focus clavier, ARIA,
+  `prefers-reduced-motion`) et **responsive mobile d'abord**.
+- ✅ **Vercel** retenu comme hébergement — **preview encore à connecter**.
+- 🟡 **Compatibilité marque blanche** : design tokens + textes configurables
+  (`lib/brand.ts`) en place ; multitenancy/portail **hors périmètre**.
 
-## Vue d'ensemble proposée
+## Vue d'ensemble
 
 ```
 Participante / Admin (navigateur, mobile d'abord)
         │
         ▼
-Frontend  (Next.js + TypeScript strict + Tailwind CSS)   🟡
+Frontend  (Next.js + TypeScript strict + Tailwind CSS)   ✅ implémenté (T2)
         │
         ▼
-Backend / API  (routes serveur Next.js)                  🟡
+Backend / API  (routes serveur Next.js)                  🟡 à venir (T3+)
         │
         ├── Auth            (Supabase Auth)               🟡
         ├── Base de données (Supabase PostgreSQL)         🟡
@@ -47,16 +48,16 @@ Backend / API  (routes serveur Next.js)                  🟡
         └── IA              (API d'IA — copilote encadré) 🟡
         │
         ▼
-Hébergement / déploiement  (Vercel)                       🟡
+Hébergement / déploiement  (Vercel)                       ✅ retenu · preview à connecter
 ```
 
 ## Composants
 
-### Frontend 🟡
-- **Next.js** (App Router envisagé), **TypeScript strict**, **Tailwind CSS**.
-- Contraintes de conception dès le départ : **accessibilité** (contrastes, clavier,
-  ARIA), **responsive mobile d'abord**, sobriété visuelle, thématisation marque
-  blanche.
+### Frontend ✅ (implémenté, T2)
+- **Next.js 16 (App Router)**, **TypeScript strict**, **Tailwind CSS 3** — en place.
+- Contraintes respectées dès le départ : **accessibilité** (contraste WCAG AA, clavier,
+  ARIA, `prefers-reduced-motion`), **responsive mobile d'abord**, sobriété visuelle,
+  thématisation marque blanche (tokens + `lib/brand.ts`).
 - **Format d'auteur ≠ format affiché** : la participante lit un **cours riche rendu en
   HTML**, mais le contenu est **rédigé et versionné au format d'auteur** (Markdown/MDX
   ou données structurées **dans Git**, orientation V1), **pas** en HTML brut. Rendu sûr
@@ -155,11 +156,12 @@ La compatibilité marque blanche est **préparée**, pas **construite** en V1.
   de marque » ;
 - le cœur générique n'emploie pas de langage religieux (voir [VISION.md](VISION.md)).
 
-### Direction artistique et design tokens 🟡
+### Direction artistique et design tokens ✅ (implémenté, T2)
 
 - La **palette et la typographie officielles** (Sora / Inter / Caveat, tokens
-  `--ss-*`) sont définies dans [PRODUCT-SPEC.md](PRODUCT-SPEC.md) (§16 bis) et doivent
-  être **centralisées dans les design tokens** ; c'est la **seule** source de vérité.
+  `--ss-*`) sont définies dans [PRODUCT-SPEC.md](PRODUCT-SPEC.md) (§16 bis) et
+  **centralisées** dans `app/globals.css` (valeurs canoniques + canaux RGB dérivés),
+  consommées par Tailwind. C'est la **seule** source de vérité.
   Aucune nouvelle couleur structurante sans justification ; variations d'opacité
   autorisées.
 - **Source d'inspiration** : la référence visuelle officielle (page opt-in

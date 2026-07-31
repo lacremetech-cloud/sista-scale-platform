@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Sora, Inter, Caveat } from "next/font/google";
+import { brand } from "@/lib/brand";
 import "./globals.css";
 
 // Sora est disponible jusqu'au poids 800 via Google Fonts / next/font
@@ -26,9 +27,8 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Sista Scale — L'incubateur pour construire ton agence de génération de leads",
-  description:
-    "Sista Scale accompagne une femme dans la construction, de zéro, de sa propre agence de services digitaux : copywriting, tunnel de vente, publicité Meta, prospection et closing. Apprendre, appliquer, produire — en 30 jours.",
+  title: brand.pageTitle,
+  description: brand.metaDescription,
 };
 
 export const viewport: Viewport = {

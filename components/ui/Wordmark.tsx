@@ -1,11 +1,12 @@
 import { cn } from "@/lib/cn";
+import { brand } from "@/lib/brand";
 
 type WordmarkProps = {
   className?: string;
 };
 
 /**
- * Marque nominale « SISTA SCALE. » — le point est mauve (moment de marque).
+ * Marque nominale (nom depuis lib/brand) — le point est mauve (moment de marque).
  * Pas de logo importé : la référence base64 de la page opt-in n'est pas réutilisée.
  */
 export function Wordmark({ className }: WordmarkProps) {
@@ -16,7 +17,8 @@ export function Wordmark({ className }: WordmarkProps) {
         className,
       )}
     >
-      Sista Scale<span className="text-ss-mauve">.</span>
+      {brand.name}
+      <span className="text-ss-mauve">.</span>
     </span>
   );
 }

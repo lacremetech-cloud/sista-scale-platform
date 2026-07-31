@@ -3,11 +3,31 @@
 @tailwind utilities;
 
 /*
-  Design tokens Sista Scale V1 — source de vérité.
-  Palette officielle : docs/PRODUCT-SPEC.md §16 bis.
-  Exposés en canaux RGB pour permettre les modificateurs d'opacité Tailwind.
+  Design tokens Sista Scale V1.
+
+  Chaîne de vérité unique :
+    1. docs/PRODUCT-SPEC.md §16 bis  → documente l'identité officielle ;
+    2. ce fichier (globals.css)      → en est l'IMPLÉMENTATION ;
+    3. tailwind.config.ts            → CONSOMME ces variables.
+
+  Les valeurs canoniques sont les hex/rgba officiels ci-dessous. Les canaux
+  `--ss-*-rgb` en sont DÉRIVÉS : ils n'existent que pour permettre les
+  modificateurs d'opacité Tailwind (`rgb(var(--token) / <alpha-value>)`).
 */
 :root {
+  /* --- Valeurs canoniques officielles (source) --- */
+  --ss-black: #07040d;
+  --ss-plum: #1a0e2b;
+  --ss-mauve: #b86ee8;
+  --ss-mauve-bright: #d89bf5;
+  --ss-mauve-soft: #e3c4f2;
+  --ss-mauve-glow: rgba(184, 110, 232, 0.45);
+  --ss-mint: #86efac;
+  --ss-ink: #ffffff;
+  --ss-muted: #9a86b0;
+  --ss-muted-2: #6e5d85;
+
+  /* --- Canaux RGB DÉRIVÉS des valeurs ci-dessus (pour l'opacité Tailwind) --- */
   --ss-black-rgb: 7 4 13;
   --ss-plum-rgb: 26 14 43;
   --ss-mauve-rgb: 184 110 232;
@@ -18,8 +38,14 @@
   --ss-muted-rgb: 154 134 176;
   --ss-muted-2-rgb: 110 93 133;
 
-  /* Halo officiel (mauve à 45%) — pour les ombres et dégradés décoratifs. */
-  --ss-mauve-glow: rgb(184 110 232 / 0.45);
+  /* --- Tokens sémantiques (minimal, réellement utilisés) --- */
+  --ss-radius-pill: 9999px;
+  --ss-radius-card: 1rem;
+  --ss-radius-modal: 1.375rem;
+  --ss-shadow-cta: 0 8px 24px rgb(184 110 232 / 0.28);
+  --ss-shadow-cta-hover: 0 16px 44px rgb(184 110 232 / 0.5);
+  --ss-shadow-card: 0 8px 30px rgb(7 4 13 / 0.35);
+  --ss-section-y: clamp(4rem, 8vw, 6rem);
 
   color-scheme: dark;
 }

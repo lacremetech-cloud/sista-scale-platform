@@ -9,8 +9,8 @@ La roadmap est organisée en **tranches verticales** : chaque tranche livre un
 **objectif · inclus · exclu · dépendances · définition de terminé (DoD)**.
 
 > Ordre indicatif. Chaque tranche impliquant une orientation d'architecture doit être
-> précédée d'un ADR (voir [adr/](adr/README.md)). **Seule la tranche T1 est engagée à
-> ce jour.**
+> précédée d'un ADR (voir [adr/](adr/README.md)). **T1 est terminée ; T2 est
+> implémentée et en validation ; les tranches suivantes ne sont pas engagées.**
 
 > **Vocabulaire** : les tranches produit sont numérotées **T1…T13** ; elles sont
 > distinctes des **Étapes 0 à 8** de la progression pédagogique
@@ -21,14 +21,14 @@ La roadmap est organisée en **tranches verticales** : chaque tranche livre un
 
 On ne découpe **pas** horizontalement (toutes les missions, puis tous les quiz, puis
 toutes les corrections…). On livre d'abord une **première boucle participante complète**
-sur une mission réelle (T3), on la **teste** (T4), **puis** on étend. Le produit doit
+sur une **mission complète** (T3), on la **teste** (T4), **puis** on étend. Le produit doit
 soutenir en continu le **double rail** (commercial + delivery), les **modes Terrain /
 Laboratoire** et la distinction **preuve de compétence / résultat terrain** (voir
 [PEDAGOGY.md](PEDAGOGY.md)).
 
 ---
 
-## T1 — Fondations documentaires ✅ (en cours)
+## T1 — Fondations documentaires ✅ (terminée)
 
 - **Objectif** : établir et valider les fondations pédagogiques et produit avant tout
   développement.
@@ -36,24 +36,26 @@ Laboratoire** et la distinction **preuve de compétence / résultat terrain** (v
   produit, architecture, roadmap, modèle de contenu, métriques, questions ouvertes, ADR).
 - **Exclu** : tout code applicatif, toute infrastructure, tout secret.
 - **Dépendances** : aucune.
-- **DoD** : documents validés, cohérents, liens valides, aucun secret, PR ouverte vers
-  la branche principale (non fusionnée).
+- **DoD** : documents validés, cohérents, liens valides, aucun secret. **Fusionnée dans
+  `main`.**
 
-## T2 — Socle visuel et ADR techniques
+## T2 — Socle visuel et ADR techniques 🔄 (implémentée, en validation)
 
 - **Objectif** : initialiser l'application et acter les choix de stack.
-- **Inclus** : **Next.js**, **TypeScript strict**, **Tailwind**, conventions, tests,
-  **page manifeste statique**, **preview Vercel**, **premiers design tokens de marque
-  blanche**, ADR techniques.
+- **Inclus** : **Next.js 16**, **TypeScript strict**, **Tailwind 3**, conventions,
+  tests (Vitest) et **CI** (GitHub Actions), **page manifeste** responsive, **design
+  tokens officiels** `--ss-*`, ADR technique ([ADR 0002](adr/0002-socle-applicatif-t2.md)).
 - **Exclu** : auth, contenus dynamiques, **aucun multitenant complet**.
-- **Dépendances** : T1 ; ADR de stack.
-- **DoD** : app buildable et déployable en **preview**, tests et lint verts,
-  accessibilité et responsive de base, tokens de marque en place.
+- **Dépendances** : T1 ; ADR de stack (acté).
+- **DoD** : app buildable, lint/typecheck/tests/build verts, accessibilité (WCAG AA de
+  base) et responsive, tokens de marque en place. **Preview Vercel à connecter** ; la PR
+  reste **non fusionnée** tant que la preview et la validation finale ne sont pas
+  obtenues.
 
-## T3 — Première boucle participante complète
+## T3 — Première boucle participante complète (tranche suivante)
 
 - **Objectif** : rendre jouable une **première boucle de bout en bout** sur **une
-  mission réelle de l'Étape 0**, testable par une utilisatrice.
+  mission complète de l'Étape 0**, testable par une utilisatrice.
 - **Inclus** : authentification ; tableau de bord minimal ; page de mission ; cours
   rendu ; quiz minimal ; réponse ou **livrable texte/lien** ; **feedback minimal** ;
   progression ; déblocage.
@@ -178,8 +180,8 @@ Laboratoire** et la distinction **preuve de compétence / résultat terrain** (v
 
 | Tranche | Résultat | Statut |
 |---------|----------|--------|
-| T1 | Fondations documentaires | En cours |
-| T2 | Socle visuel + ADR techniques | À venir |
+| T1 | Fondations documentaires | Terminée |
+| T2 | Socle visuel + ADR techniques | Implémentée, en validation |
 | T3 | Première boucle participante complète | À venir |
 | T4 | Alpha pédagogique (3-5 testeuses) | À venir |
 | T5 | Étapes 0 à 2 complètes | À venir |

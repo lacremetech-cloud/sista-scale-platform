@@ -5,8 +5,10 @@
 > [ARCHITECTURE.md](ARCHITECTURE.md) · [ROADMAP.md](ROADMAP.md)
 
 Ce document décrit le **comportement produit** attendu. Il ne décrit pas
-l'implémentation (voir [ARCHITECTURE.md](ARCHITECTURE.md)). Aucun code n'est produit
-pendant la phase de fondation.
+l'implémentation (voir [ARCHITECTURE.md](ARCHITECTURE.md)). La **page manifeste** et
+l'**identité visuelle** sont **implémentées** (T2) ; les fonctionnalités applicatives
+(auth, missions dynamiques, quiz, livrables, corrections…) arrivent aux tranches
+suivantes.
 
 ## 1. Rôles utilisateur
 
@@ -244,12 +246,10 @@ confondus avec les **preuves de compétence** : les afficher séparément.
 
 ## 16 bis. Identité visuelle V1 (palette et typographie officielles)
 
-> **Référence de spécification, non implémentée ici.** Ces valeurs sont la palette et
-> la typographie **officielles** de Sista Scale V1. Elles doivent être **centralisées
-> dans les design tokens** au moment de l'implémentation (tranche **T2**, voir
-> [ROADMAP.md](ROADMAP.md) et la section marque blanche de
-> [ARCHITECTURE.md](ARCHITECTURE.md)). Aucun code n'est créé pendant la phase de
-> fondation.
+> **Identité officielle — implémentée en T2.** Ces valeurs sont la palette et la
+> typographie **officielles** de Sista Scale V1. Elles sont **centralisées dans les
+> design tokens** (`app/globals.css` → Tailwind ; voir [ARCHITECTURE.md](ARCHITECTURE.md)),
+> qui en sont l'implémentation. La page manifeste applique cette identité.
 
 **Règles** :
 
@@ -261,9 +261,13 @@ confondus avec les **preuves de compétence** : les afficher séparément.
 
 | Police | Graisses | Usage |
 |--------|----------|-------|
-| **Sora** | 400, 600, 700, 800, 900 | titres, boutons, badges |
+| **Sora** | 400, 600, 700, 800 | titres, boutons, badges |
 | **Inter** | 400, 500, 600 | textes courants |
 | **Caveat** | 500, 600 | annotations manuscrites ponctuelles (ex. « c'est offert 🎁 ») |
+
+> **Note Sora** : l'axe Google Fonts / `next/font` de **Sora plafonne à 800**. Le poids
+> **900** n'est donc pas chargé (pas de graisse synthétique) ; les titres utilisent
+> **800** (`font-extrabold`).
 
 ### Palette officielle (design tokens)
 

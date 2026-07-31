@@ -31,8 +31,14 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <Button href="#parcours" variant="secondary" className="px-5 py-2.5 text-sm">
-          Découvrir le parcours
+        <Button
+          href="#parcours"
+          variant="secondary"
+          className="whitespace-nowrap px-5 py-2.5 text-sm"
+        >
+          {/* Libellé court sur mobile, complet dès que la place le permet. */}
+          <span className="sm:hidden">Le parcours</span>
+          <span className="hidden sm:inline">Découvrir le parcours</span>
         </Button>
       </div>
     </header>
