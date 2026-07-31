@@ -2,9 +2,9 @@ import { Wordmark } from "@/components/ui/Wordmark";
 import { Button } from "@/components/ui/Button";
 
 const navLinks = [
-  { href: "#manifeste", label: "Manifeste" },
-  { href: "#piliers", label: "Les 4 piliers" },
-  { href: "#parcours", label: "Le parcours" },
+  { href: "#pourquoi", label: "Le digital" },
+  { href: "#systeme", label: "Comment ça marche" },
+  { href: "#competences", label: "Les compétences" },
 ];
 
 /** En-tête collant avec wordmark, navigation d'ancres et action principale. */
@@ -32,7 +32,7 @@ export function SiteHeader() {
         </nav>
 
         <Button
-          href="#parcours"
+          href="#competences"
           variant="secondary"
           className="whitespace-nowrap px-5 py-2.5 text-sm"
         >

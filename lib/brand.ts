@@ -12,8 +12,8 @@ export const brand = {
   tagline: "L'incubateur des femmes ambitieuses",
   /** Titre de page (metadata Next.js). */
   pageTitle:
-    "Sista Scale — L'incubateur pour construire ton agence de génération de leads",
-  /** Description metadata. */
+    "Sista Scale — Apprends une compétence qui aide les entreprises à trouver plus de clients",
+  /** Description metadata (langage simple, sans jargon ni promesse de revenus). */
   metaDescription:
-    "Sista Scale accompagne une femme dans la construction, de zéro, de sa propre agence de services digitaux : copywriting, tunnel de vente, publicité Meta, prospection et closing. Apprendre, appliquer, produire — en 30 jours.",
+    "Tu pars de zéro ? C'est prévu. Sista Scale t'apprend, pas à pas, à construire puis vendre un service de marketing digital recherché : aider des entreprises à obtenir davantage de demandes de personnes intéressées. Sans stock, sans local, sans gros capital de départ.",
 } as const;

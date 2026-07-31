@@ -3,22 +3,18 @@ import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { pillars } from "@/lib/content";
 
-/** Schéma visuel des quatre piliers assemblés en un système de génération de leads. */
+/** §7 — Les quatre piliers, vulgarisés, assemblés en un système. */
 export function Pillars() {
   return (
-    <Section id="piliers" labelledBy="piliers-title" className="bg-ss-plum/20">
+    <Section id="piliers" labelledBy="piliers-title">
       <div className="mx-auto max-w-3xl text-center">
-        <Badge>Un système, pas des compétences éparses</Badge>
+        <Badge>Les quatre piliers</Badge>
         <h2
           id="piliers-title"
           className="mt-6 font-sora text-3xl font-extrabold tracking-[-0.02em] sm:text-4xl"
         >
-          Les quatre piliers
+          Quatre savoir-faire, un seul système
         </h2>
-        <p className="mt-4 font-inter text-lg text-ss-muted">
-          Assemblés, ils forment le système complet que tu proposes aux entreprises :
-          des prospects qualifiés, de bout en bout.
-        </p>
       </div>
 
       <ol className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -41,6 +37,12 @@ export function Pillars() {
           </li>
         ))}
       </ol>
+
+      <p className="mx-auto mt-8 max-w-3xl rounded-card border border-ss-mauve/20 bg-ss-mauve/5 px-5 py-4 text-center font-inter text-lg text-ss-ink">
+        Tu n&apos;apprends pas quatre outils séparés. Tu apprends à les{" "}
+        <strong className="font-semibold">assembler</strong> pour construire un système
+        complet.
+      </p>
     </Section>
   );
 }

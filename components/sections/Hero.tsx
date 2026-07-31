@@ -1,9 +1,8 @@
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Halo } from "@/components/ui/Halo";
-import { brand } from "@/lib/brand";
 
-/** Hero d'entrée : promesse de marque, sans langage religieux ni promesse de revenu. */
+/** Hero d'entrée — accessible aux grandes débutantes, sans jargon ni promesse de revenus. */
 export function Hero() {
   return (
     <section
@@ -17,35 +16,34 @@ export function Hero() {
       />
 
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center text-center">
-        <Badge className="motion-safe:animate-ss-rise">{brand.tagline}</Badge>
+        <Badge className="motion-safe:animate-ss-rise">
+          Commence ici · Aucun prérequis
+        </Badge>
 
         <h1
           id="hero-title"
-          className="mt-6 font-sora text-4xl font-extrabold leading-[1.08] tracking-[-0.022em] sm:text-6xl"
+          className="mt-6 font-sora text-4xl font-extrabold leading-[1.1] tracking-[-0.022em] sm:text-6xl"
         >
-          <span className="text-ss-mauve-bright">Construis</span> ton agence de
-          génération de leads.
-          <span className="block">Apprends à signer, puis à livrer.</span>
+          Apprends une compétence qui aide les entreprises à{" "}
+          <span className="text-ss-mauve-bright">trouver plus de clients</span>.
         </h1>
 
         <p className="mt-6 max-w-2xl font-inter text-base leading-relaxed text-ss-muted sm:text-lg">
-          Un parcours concret pour maîtriser les quatre piliers d&apos;un système
-          d&apos;acquisition — <strong className="font-semibold text-ss-ink">copywriting,
-          tunnel de vente, publicité Meta, prospection &amp; closing</strong> — et
-          construire, de zéro, ta propre activité de services digitaux.
+          Tu pars de zéro ?{" "}
+          <strong className="font-semibold text-ss-ink">C&apos;est prévu.</strong>{" "}
+          Sista Scale t&apos;apprend, pas à pas, à construire puis vendre un service
+          de marketing digital recherché — sans stock, sans local et sans gros capital
+          de départ.
         </p>
 
-        <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
-          <Button href="#parcours" withArrow>
-            Découvrir le parcours
-          </Button>
-          <Button href="#manifeste" variant="secondary">
-            Lire le manifeste
+        <div className="mt-10">
+          <Button href="#systeme" withArrow>
+            Comprendre comment ça marche
           </Button>
         </div>
 
-        <p className="mt-6 font-caveat text-xl text-ss-mauve-bright">
-          conçu pour être réalisable en 30 jours
+        <p className="mt-6 max-w-xl font-inter text-sm text-ss-muted">
+          Une activité qui peut s&apos;exercer à distance et évoluer avec tes ambitions.
         </p>
       </div>
     </section>
