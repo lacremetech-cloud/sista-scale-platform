@@ -1,29 +1,36 @@
-# ARCHITECTURE — Socle frontend acté, back-end à venir
+# ARCHITECTURE — Socle frontend et boucle participante actés, extensions à venir
 
 > Document fondateur. Le **socle frontend (T2)** est **implémenté** (Next.js,
-> TypeScript strict, Tailwind, design tokens, tests, CI) ; le **back-end** (auth, base,
-> stockage, vidéo, emails, paiement, IA) **n'est pas encore intégré** et reste une
-> orientation. Voir aussi : [PRODUCT-SPEC.md](PRODUCT-SPEC.md) · [ROADMAP.md](ROADMAP.md) ·
-> [adr/README.md](adr/README.md) · [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)
+> TypeScript strict, Tailwind, design tokens, tests, CI). La **tranche T3** ajoute
+> l'**authentification et la persistance** (Supabase Auth + Postgres sous RLS, voir
+> [ADR 0003](adr/0003-supabase-auth-data-t3.md)). Les autres briques back-end
+> (stockage/fichiers, vidéo, emails, paiement, IA) **ne sont pas encore intégrées** et
+> restent des orientations. Voir aussi : [PRODUCT-SPEC.md](PRODUCT-SPEC.md) ·
+> [ROADMAP.md](ROADMAP.md) · [adr/README.md](adr/README.md) ·
+> [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)
 
 ## Statut des décisions
 
 Ce document distingue clairement :
 
-- ✅ **Actée et implémentée** : présente dans le code (tranche T2).
+- ✅ **Actée et implémentée** : présente dans le code (tranches T2–T3).
 - 🟡 **Orientation à valider** : proposée, à confirmer par un ADR avant implémentation.
 
-## Décisions actées et implémentées (T2)
+## Décisions actées et implémentées (T2–T3)
 
 - ✅ **Documentation avant développement** : fondations validées (voir
   [ADR 0001](adr/0001-documentation-before-development.md)).
 - ✅ **Frontend Next.js (App Router) + TypeScript strict + Tailwind CSS** — implémenté
   (voir [ADR 0002](adr/0002-socle-applicatif-t2.md)).
 - ✅ **Design tokens officiels `--ss-*`** centralisés (`app/globals.css` → Tailwind).
+- ✅ **Authentification Supabase (email/mot de passe) + Postgres sous RLS** — implémenté
+  en T3 (voir [ADR 0003](adr/0003-supabase-auth-data-t3.md)) : accès via clé publiable
+  uniquement, aucune clé privilégiée dans l'application, aucun accès anonyme aux données
+  personnelles, build **sans secret**. **Connexion à un projet distant à confirmer** (Q13).
 - ✅ **Tests (Vitest) et CI (GitHub Actions : lint → typecheck → test → build)** — en place.
 - ✅ **Accessibilité de base** (contraste WCAG AA, focus clavier, ARIA,
   `prefers-reduced-motion`) et **responsive mobile d'abord**.
-- ✅ **Vercel** retenu comme hébergement — **preview encore à connecter**.
+- ✅ **Vercel** retenu comme hébergement — preview connectée.
 - 🟡 **Compatibilité marque blanche** : design tokens + textes configurables
   (`lib/brand.ts`) en place ; multitenancy/portail **hors périmètre**.
 
@@ -36,10 +43,10 @@ Participante / Admin (navigateur, mobile d'abord)
 Frontend  (Next.js + TypeScript strict + Tailwind CSS)   ✅ implémenté (T2)
         │
         ▼
-Backend / API  (routes serveur Next.js)                  🟡 à venir (T3+)
+Backend / API  (Server Actions + routes serveur Next.js)  ✅ T3 (boucle participante)
         │
-        ├── Auth            (Supabase Auth)               🟡
-        ├── Base de données (Supabase PostgreSQL)         🟡
+        ├── Auth            (Supabase Auth)               ✅ T3 (email/mot de passe)
+        ├── Base de données (Supabase PostgreSQL + RLS)   ✅ T3
         ├── Stockage        (Supabase Storage)            🟡
         ├── Vidéos          (Bunny Stream)                🟡
         ├── Emails          (Resend)                      🟡
@@ -48,7 +55,7 @@ Backend / API  (routes serveur Next.js)                  🟡 à venir (T3+)
         └── IA              (API d'IA — copilote encadré) 🟡
         │
         ▼
-Hébergement / déploiement  (Vercel)                       ✅ retenu · preview à connecter
+Hébergement / déploiement  (Vercel)                       ✅ retenu · preview connectée
 ```
 
 ## Composants
@@ -63,25 +70,36 @@ Hébergement / déploiement  (Vercel)                       ✅ retenu · previe
   ou données structurées **dans Git**, orientation V1), **pas** en HTML brut. Rendu sûr
   (assainissement) à prévoir. Voir [CONTENT-MODEL.md](CONTENT-MODEL.md).
 
-### Backend / API 🟡
-- Logique côté serveur via les **routes serveur de Next.js** (orientation), à
-  confronter à une API dédiée si le besoin grandit.
-- Séparation nette entre logique métier, accès données et présentation.
+### Backend / API ✅ (T3)
+- Logique côté serveur via les **Server Actions** et **routes serveur** de Next.js
+  (auth, diagnostic, quiz, livrable, validation).
+- **Séparation nette** : logique métier **pure** (`lib/domain/`, testée sans IO), accès
+  données scopés par utilisateur (`lib/data/`), présentation (composants).
+- **Chaque page protégée vérifie l'utilisateur côté serveur** (`supabase.auth.getUser()`) ;
+  le `proxy.ts` (convention Next.js 16) rafraîchit la session sans être l'unique contrôle.
 
-### Authentification 🟡
-- **Supabase Auth** envisagé (email + mot de passe au minimum, options ultérieures à
-  décider).
-- Gestion des rôles : participante, administrateur/équipe, intervenant.
-- Sécurité : sessions, protection des routes admin, moindre privilège.
+### Authentification ✅ (T3)
+- **Supabase Auth**, **email + mot de passe** uniquement pour T3 (pas de fournisseur
+  social, pas de MFA). Confirmation d'e-mail via `app/auth/callback`.
+- Accès applicatif par **clé publiable** uniquement ; **aucune clé privilégiée** dans
+  l'application.
+- Gestion des rôles à venir (participante en T3 ; administrateur/équipe, intervenant
+  ultérieurement).
+- Voir [ADR 0003](adr/0003-supabase-auth-data-t3.md).
 
-### Base de données 🟡
-- **PostgreSQL via Supabase** pour l'**état de la participante** (progression, réponses,
-  livrables, corrections). **Aucune base créée pendant la fondation.**
+### Base de données ✅ (T3)
+- **PostgreSQL via Supabase** pour l'**état de la participante**. Six tables :
+  `profiles`, `participant_diagnostics`, `mission_progress`, `quiz_attempts`,
+  `mission_submissions`, `competency_validations`.
+- **Row Level Security activée sur toutes les tables** : chaque participante n'accède
+  qu'à ses propres lignes (`(select auth.uid())`). Droits **révoqués pour `anon`**,
+  **accordés à `authenticated`** ; aucune politique publique permissive.
 - Le **contenu éditorial** (cours, missions) vit **hors base**, versionné dans Git
-  (format d'auteur) ; la base porte l'**état**, pas le contenu source.
-- Le modèle de données devra refléter [CONTENT-MODEL.md](CONTENT-MODEL.md).
+  (modules TypeScript typés en T3) ; la base porte l'**état**, pas le contenu source.
+- Le modèle de données reflète [CONTENT-MODEL.md](CONTENT-MODEL.md).
 - **Règle permanente** : ne jamais modifier une migration déjà appliquée ; toute
-  évolution passe par une nouvelle migration (voir [CLAUDE.md](../CLAUDE.md)).
+  évolution passe par une nouvelle migration (voir [CLAUDE.md](../CLAUDE.md)). Migrations
+  dans `supabase/migrations/`.
 
 ### Stockage 🟡
 - **Stockage privé** (Supabase Storage envisagé) pour les **médias et fichiers de

@@ -53,6 +53,29 @@ pas à surveiller de façon anxiogène. Principe majeur :
 - abandons et reprises ;
 - **coût IA par participante**.
 
+## Événements de domaine (T3)
+
+La tranche T3 introduit un **modèle d'événements de domaine** (dans le code, sans outil
+d'analytics externe : aucune donnée n'est envoyée à un tiers). Ces événements nomment
+les moments-clés de la boucle participante et servent de socle **stable** aux futurs
+indicateurs ci-dessus. Ils sont définis dans `lib/domain/events.ts` :
+
+| Événement | Moment |
+|-----------|--------|
+| `account_created` | Compte créé. |
+| `diagnostic_completed` | Diagnostic d'entrée terminé. |
+| `mission_started` | Première ouverture d'une mission. |
+| `quiz_attempted` | Tentative de quiz enregistrée. |
+| `quiz_passed` | Quiz réussi (seuil ≥ 80 %). |
+| `submission_saved` | Brouillon de livrable enregistré. |
+| `submission_submitted` | Livrable soumis. |
+| `competency_validated` | Compétence validée. |
+| `mission_completed` | Mission terminée. |
+
+> En T3, ces événements décrivent le **modèle** ; aucune collecte analytique externe
+> n'est mise en place. Toute instrumentation ultérieure respectera les « Règles d'usage »
+> ci-dessous et la protection des données.
+
 ## Règles d'usage
 
 - Mesurer **peu**, mais utile : chaque indicateur doit servir une décision (aider une

@@ -6,11 +6,14 @@ habitudes individuelles. En cas de doute, il faut relire ce fichier et les docum
 fondateurs avant d'agir.
 
 > Statut du dépôt à ce jour : **fondations documentaires (T1) validées ; développement
-> par tranches verticales en cours** (voir [docs/ROADMAP.md](docs/ROADMAP.md)). La
-> tranche **T2 (socle applicatif)** est implémentée et en validation.
+> par tranches verticales en cours** (voir [docs/ROADMAP.md](docs/ROADMAP.md)). Les
+> tranches **T1** et **T2 (socle applicatif)** sont terminées (fusionnées dans `main`) ;
+> la tranche **T3 (première boucle participante)** est implémentée et en revue.
 > Le développement se fait tranche par tranche : chaque orientation d'infrastructure
-> (Supabase, Bunny, Stripe, IA, paiement) reste **non implémentée** tant qu'un ADR ne
-> l'a pas actée. Aucun secret n'est jamais committé.
+> (Bunny, Stripe, IA, paiement) reste **non implémentée** tant qu'un ADR ne l'a pas
+> actée. **Supabase (auth + base) est acté par l'[ADR 0003](docs/adr/0003-supabase-auth-data-t3.md)**
+> pour T3 (base sous RLS, clé publiable uniquement, aucune clé privilégiée dans
+> l'application, build sans secret). Aucun secret n'est jamais committé.
 
 ## 1. Lire avant d'agir
 

@@ -6,9 +6,10 @@
 
 Ce document décrit le **comportement produit** attendu. Il ne décrit pas
 l'implémentation (voir [ARCHITECTURE.md](ARCHITECTURE.md)). La **page manifeste** et
-l'**identité visuelle** sont **implémentées** (T2) ; les fonctionnalités applicatives
-(auth, missions dynamiques, quiz, livrables, corrections…) arrivent aux tranches
-suivantes.
+l'**identité visuelle** sont **implémentées** (T2). La **première boucle participante**
+(auth, diagnostic, tableau de bord, mission, cours, quiz, livrable, feedback, validation
+de compétence, déblocage) est **implémentée en T3** sur une mission (voir §2 bis) ; les
+corrections humaines, la vidéo, l'IA et le paiement arrivent aux tranches suivantes.
 
 ## 1. Rôles utilisateur
 
@@ -50,6 +51,51 @@ suivantes.
     validées.
 
 Cette liste est la **tranche verticale de référence** du produit.
+
+## 2 bis. Boucle T3 implémentée (première mission)
+
+La tranche **T3** implémente cette boucle de bout en bout sur **une** mission,
+`comprendre-le-modele` (Étape 0). Ce qui est livré :
+
+- **Compte** (Supabase Auth, email/mot de passe) : `/inscription`, `/connexion`,
+  confirmation via `/auth/callback`.
+- **Diagnostic d'entrée** (`/onboarding`) : prénom, situation, expérience du digital,
+  disponibilité hebdomadaire, objectif principal, principal obstacle, cas préféré
+  (facultatif). **Aucune donnée sensible** (religion, origine, voile, santé, revenus,
+  situation familiale détaillée) n'est demandée.
+- **Tableau de bord** (`/dashboard`) : accueil personnalisé (prénom), **prochaine
+  action**, progression générale et par rail (Fondations / Commercial / Delivery),
+  missions accessibles / à venir / validées, compétences validées, **rappel
+  d'autonomie**, déconnexion. Gamification **sobre** : ni points, ni classement, ni
+  « streak », ni pourcentage cosmétique.
+- **Mission** (`/missions/comprendre-le-modele`) : cours structuré (durée 7–12 min),
+  **chaque terme technique défini à sa première apparition** (`lead`, `CRM`,
+  `delivery`…), **4 cas obligatoires** (panneaux solaires, centre esthétique, centre de
+  formation, salle de sport). Aucun sigle opaque (pas de « SMMA »).
+- **Quiz** : 7 questions, seuil **80 %**, feedback **par erreur**, **réessayable**,
+  chaque tentative enregistrée. Les bonnes réponses ne sont **jamais** envoyées au client.
+- **Livrable texte** : choix d'un cas + 7 réponses, validation (Zod), **brouillon
+  enregistrable**, persistance par participante.
+- **Feedback / validation** honnête et automatique : réussite du quiz **et** complétude
+  du livrable. Disclaimer affiché **tel quel** : « Cette première validation vérifie que
+  tu as compris le mécanisme et complété tous les éléments. Elle ne juge pas encore la
+  viabilité commerciale de la niche ou de l'offre. »
+- **Validation de compétence** : `understand_service_model` (méthode `rule_based`).
+- **Déblocage déclaratif** : les missions dont **tous les prérequis de compétences** sont
+  validés deviennent accessibles. Deux missions suivantes (`explorer-les-niches`,
+  `organiser-son-plan-action`) requièrent cette compétence et restent affichées
+  « bientôt disponible » (pas de lien mort).
+
+**Mindset transversal** : deux callouts calmes accompagnent la mission — un rappel de
+**réassurance** (le doute est normal, on avance par petits pas) et un rappel
+d'**autonomie** (l'objectif est d'apprendre à décider seule, pas de dépendre d'une
+correction). **L'IA** reste présentée comme **copilote à venir** (sur la page manifeste) ;
+**aucune fonctionnalité d'IA n'est livrée en T3** (pas d'API, pas de fournisseur).
+
+**Sécurité produit** : chaque page protégée vérifie l'utilisateur côté serveur ; la base
+est sous **RLS** (une participante ne peut ni lire ni modifier les données d'une autre) ;
+la page publique reste fonctionnelle ; le build compile **sans secret**. Voir
+[ADR 0003](adr/0003-supabase-auth-data-t3.md).
 
 ## 3. Parcours administrateur
 
